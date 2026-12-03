@@ -1,0 +1,85 @@
+{
+  "isMod": true,
+  "IDs": [
+    "servercore"
+  ],
+  "hash": "ec5fdf4798e29e483fa861dead101b0d9d6d72cb",
+  "version": "1.5.20+26.3",
+  "deps": [
+    "minecraft",
+    "fabric-lifecycle-events-v1",
+    "fabric-command-api-v2",
+    "fabricloader",
+    "fabric-api-base"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "placeholder-api"
+      ],
+      "version": "3.2.0+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/placeholder-api-3.2.0+26.3.jar",
+      "id": "placeholder-api",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "space_arim_dazzleconf_dazzleconf-ext-snakeyaml"
+      ],
+      "version": "1.3.0-M2",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/dazzleconf-ext-snakeyaml-1.3.0-M2.jar",
+      "id": "space_arim_dazzleconf_dazzleconf-ext-snakeyaml",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_yaml_snakeyaml"
+      ],
+      "version": "2.7",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/snakeyaml-2.7.jar",
+      "id": "org_yaml_snakeyaml",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "space_arim_dazzleconf_dazzleconf-core"
+      ],
+      "version": "1.3.0-M2",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/dazzleconf-core-1.3.0-M2.jar",
+      "id": "space_arim_dazzleconf_dazzleconf-core",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "servercore",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

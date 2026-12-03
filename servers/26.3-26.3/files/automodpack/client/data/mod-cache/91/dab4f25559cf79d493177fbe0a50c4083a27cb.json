@@ -1,0 +1,49 @@
+{
+  "isMod": true,
+  "IDs": [
+    "zconfig"
+  ],
+  "hash": "91dab4f25559cf79d493177fbe0a50c4083a27cb",
+  "version": "1.0.0+26.x",
+  "deps": [
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_core"
+      ],
+      "version": "3.8.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/core-3.8.3.jar",
+      "id": "com_electronwill_night-config_core",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_toml"
+      ],
+      "version": "3.8.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/toml-3.8.3.jar",
+      "id": "com_electronwill_night-config_toml",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "zconfig",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,54 @@
+{
+  "isMod": true,
+  "IDs": [
+    "skyboxify"
+  ],
+  "hash": "b24b18f87c6301aef4812f6d0e769b2d7c7bbd1f",
+  "version": "3.4",
+  "deps": [
+    "minecraft",
+    "fabric-resource-loader-v1",
+    "fabric-command-api-v2",
+    "fabricloader",
+    "yet_another_config_lib_v3"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "mixinsquared"
+      ],
+      "version": "0.2.0",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinsquared-fabric-0.2.0.jar",
+      "id": "mixinsquared",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_moulberry_mixinconstraints"
+      ],
+      "version": "1.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinconstraints-1.1.0.jar",
+      "id": "com_moulberry_mixinconstraints",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "skyboxify",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

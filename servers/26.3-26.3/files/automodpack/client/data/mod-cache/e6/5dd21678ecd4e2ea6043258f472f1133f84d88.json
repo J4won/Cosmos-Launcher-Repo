@@ -1,0 +1,22 @@
+{
+  "isMod": true,
+  "IDs": [
+    "wakes"
+  ],
+  "hash": "e65dd21678ecd4e2ea6043258f472f1133f84d88",
+  "version": "1.4.1",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "forgeconfigapiport",
+    "java",
+    "baguettelib",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "wakes",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

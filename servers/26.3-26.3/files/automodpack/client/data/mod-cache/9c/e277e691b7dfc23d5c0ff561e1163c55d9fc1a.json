@@ -1,0 +1,22 @@
+{
+  "isMod": true,
+  "IDs": [
+    "particular"
+  ],
+  "hash": "9ce277e691b7dfc23d5c0ff561e1163c55d9fc1a",
+  "version": "1.5.7",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "forgeconfigapiport",
+    "java",
+    "baguettelib",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "particular",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,18 @@
+{
+  "isMod": true,
+  "IDs": [
+    "entity_texture_features"
+  ],
+  "hash": "29f48f42d72007ce13b4678fac5b2ef5986879e4",
+  "version": "7.2.7",
+  "deps": [
+    "minecraft",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "entity_texture_features",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

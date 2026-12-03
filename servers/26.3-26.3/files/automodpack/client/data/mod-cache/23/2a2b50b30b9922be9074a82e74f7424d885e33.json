@@ -1,0 +1,21 @@
+{
+  "isMod": true,
+  "IDs": [
+    "controlling"
+  ],
+  "hash": "232a2b50b30b9922be9074a82e74f7424d885e33",
+  "version": "26.3.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "searchables"
+  ],
+  "nestedMods": [],
+  "id": "controlling",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

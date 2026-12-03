@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "fancytoasts"
+  ],
+  "hash": "0f33f315af8c29f53aca1d92eaa13343170a16cb",
+  "version": "1.5.1",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "fancytoasts",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

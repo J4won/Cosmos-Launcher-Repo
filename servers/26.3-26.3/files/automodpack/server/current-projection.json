@@ -1,0 +1,2365 @@
+{
+  "contentToken": "2ddde34ef38f409d8a7256c72ba7836b37d0957e",
+  "policySha1": "4f42d0858116da7b20ed5cb487f5efe023b6d6eb",
+  "createdAt": "2026-11-24T16:18:56.148900900Z",
+  "journalHead": 13,
+  "waitingMusicSha1": "",
+  "ownershipLedger": {
+    "modpackId": "iz9dnzr",
+    "entries": [
+      {
+        "logicalPath": "mods/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "fff553cf5aef69026b1b25d1435da39e9097a2f3",
+            "size": 84825097
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/AsyncParticles-26.3.2.1+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "1d3c4b461405355f3ec8f9e1d2d1db2a91f7b96e",
+            "size": 1310383
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/BadOptimizations-2.4.1-26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "4cc25ce6217326ff14169f5358921773297e9475",
+            "size": 60760
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/BetterF3-20.0.0-Fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "418b70684cf0e5a48c861216c86ae97949bc39f7",
+            "size": 719577
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/CameraOverhaul-v2.1.2-fabric+mc[26.3-plus].jar",
+        "historicalHashes": [
+          {
+            "sha1": "75bf51226af0323b851efe9dce441d606630288f",
+            "size": 137233
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/Controlling-fabric-26.3-26.3.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "232a2b50b30b9922be9074a82e74f7424d885e33",
+            "size": 86861
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/CreativeCore_FABRIC_v2.14.16_mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "80a0fc2ac1269e037b044dc70b416a6e7a625647",
+            "size": 1387375
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/DetailArmorBarReconstructed-5.3.2-26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "eca7889240793fca4479b784e8461b8493239b67",
+            "size": 130087
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/EclipseUI-fabric-1.0.5-fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "1a1fb1dba40e50912684e0745e2363e4ca49d104",
+            "size": 1515518
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/Essential_1-5-2_fabric_26-3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "237dfb76c44d98a2adc163e2fce3c48b491da31f",
+            "size": 51945163
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/Flashback-0.43.6-for-MC26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "4fd7d2d677332f58b00107b27615379eadc6cfcb",
+            "size": 201008177
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "a0d802d2cb010a5054c72f1ccf248433b6e0bafb",
+            "size": 609574
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "f565bbeb201f2305e81761429d3f1f47e1c3a321",
+            "size": 99586
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/InventoryParticles-3.3.0+26.3+fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "6fd4e3c9b0d61df87f1e02d6cbc5d58046d097a7",
+            "size": 1752422
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/Ixeris-4.6.11+26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "c45c38e918fa8565abe03904d366faac7ec6b229",
+            "size": 769078
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/Ksyxis-1.4.6.jar",
+        "historicalHashes": [
+          {
+            "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
+            "size": 23873
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/LeadPhysics-1.0.0.jar",
+        "historicalHashes": [
+          {
+            "sha1": "85e88db1d670a973bc9d6ed12dc228a40d32d7fe",
+            "size": 1106439
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/MossyLib-1.6.0+26.3+fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "48facdb59d1a9b924c88123885671bc7d64388ba",
+            "size": 183643
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/NoChatReports-FABRIC-26.3-v2.21.0.jar",
+        "historicalHashes": [
+          {
+            "sha1": "ed49e6780f20fcad080a211f8163c9d130ebdd34",
+            "size": 239561
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/OneConfig-26.3-fabric-1.7.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "440a33818b105476f51e312bd2235678cbaf96bb",
+            "size": 12848871
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/ParticleEffects-1.6.0+26.3+fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "3c4b4e119f8534e21e030ac4fee04c6f4e1d95ab",
+            "size": 314827
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/Perception-FABRIC-0.1.6.1+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "4e0aa2a34e0aed4e59a5db6213f7e04db981f08f",
+            "size": 80356
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/PlayerAnimationLibMerged-1.2.8+mc.26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "e878fad023249fb2e039ddc6ce67821e1ba22960",
+            "size": 406793
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/PresenceFootsteps-1.14.0+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2747a6c39d42ef4024a26bb43fc17be5f1eb86b5",
+            "size": 5760504
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/Ripple-1.2.5-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2448fd1e45b8b52f45a83a571a8ccd0f06ba8c37",
+            "size": 51882
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/Searchables-fabric-26.3-1.0.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2712ba020dd0d373fb39c399c89497340e290117",
+            "size": 79857
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/ShoulderSurfing-Fabric-26.3-5.3.0.jar",
+        "historicalHashes": [
+          {
+            "sha1": "33605e87e205a223dae9eb311eb2e0f04f93edf5",
+            "size": 386107
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/ShoulderSurfing-Fabric-26.3-5.3.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "e985bc7235a9854e3bb179299b53241ecdbbe396",
+            "size": 386421
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/SubtleEffects-fabric-26.3-1.15.0-hotfix.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "b91ae1d371e863c73ab23ee9e66681d255a93be6",
+            "size": 3508430
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/SubtleEffects-fabric-26.3-1.15.1-hotfix.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "ae6b7673be9b98c2c663794386d3fc339da9bd24",
+            "size": 3513791
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/aitk-1.2.2-fabric+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "3341b8f43aba9a21e701be8e150bc2d480acb53b",
+            "size": 33102
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/almanac-fabric-26.3-1.26.10.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "17aff6842e13a10fd09816497135edf82879c937",
+            "size": 1028094
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/architectury-fabric-22.0.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "7d72ecc77151be1edbf8ce3e72fc7e2370b57006",
+            "size": 622449
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/atmospherics-2.6.6-mc-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "bc4fcb49efc8027bc017a47750a3dbcc60f8fac8",
+            "size": 3106443
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/baguettelib-26.3-Fabric-2.0.7.jar",
+        "historicalHashes": [
+          {
+            "sha1": "03280769d514b26055ec0c4f11cb77fb6df020c9",
+            "size": 106523
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/bbe-fabric-1.4.0+mc26.3-mod.jar",
+        "historicalHashes": [
+          {
+            "sha1": "ef6cb9b2a7c2074e35a5994953f773e043070df3",
+            "size": 207605
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/betterf1-fabric-26.3-1.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "3ab870e07e7757bd9ce1521fd8123f73e823518d",
+            "size": 23045
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/bettersmoke-0.1.2+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "e63765d142db2779ea55a1cdd28c1d6e92fe9d87",
+            "size": 236634
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/c2me-fabric-mc26.3-0.4.2-alpha.0.116.jar",
+        "historicalHashes": [
+          {
+            "sha1": "a1a40e938200dea3872a18bf5f46bad9bfab5c65",
+            "size": 4219731
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/capes-1.5.10+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "87e14543620887cab4f055ad8d033c165b9fc5b8",
+            "size": 78113
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/chat_heads-1.3.0-fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "499cae460ad0f4f7f26982b5c60870e4ffbd4462",
+            "size": 96823
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/chatanimation-fabric-1.3.3+mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "6640621b6669e7b7fb781bfb1bd410dcff4f4fc9",
+            "size": 431862
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/cicada-lib-0.15.3+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "5e4923c662e08c73b5cd28fe23cd8a1e54cd11ef",
+            "size": 360542
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/cloth-config-fabric-26.3.159.jar",
+        "historicalHashes": [
+          {
+            "sha1": "9a5cce069380a2047250831dcb19f4ef1b15872d",
+            "size": 1135009
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/collective-26.3.0-8.40.jar",
+        "historicalHashes": [
+          {
+            "sha1": "52309c6c4d079c493a26e966a23defe74071efe5",
+            "size": 1084228
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/colorsaturation-1.3.1+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "6ebef386659013f37372d9ff660c8430125fdb48",
+            "size": 87413
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "historicalHashes": [
+          {
+            "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+            "size": 12066946
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/continuity-3.0.1+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb",
+            "size": 1002033
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/custom-glow-enchantment-outline-fabric-26.3-1.2.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "f8b4bcecc34645d4a7b9890218dde37670eaef7c",
+            "size": 694130
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/do_a_barrel_roll-fabric-3.8.5+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "c328a45b5b34fb1c7a7da35ae2099c8cbc8ae55c",
+            "size": 560685
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/dynamiccrosshair-9.15+26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "b6692ce231f4e0b030d7bca5f728168349893c59",
+            "size": 534473
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/effectual-fabric-1.4.2-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "a90ced084060f0071bcf230dedaadfe9e6191c21",
+            "size": 328864
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/eg_particle_interactions-0.10.5+26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "360c432a7f0c295f10a4e0530b6900bb85558aee",
+            "size": 998540
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/elytratrails-1.6.9-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2bc8ea6094851951ce0aced326ebcbc43b09405b",
+            "size": 390816
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/emf_compat_core_fabric_26.3_2.3.2.jar",
+        "historicalHashes": [
+          {
+            "sha1": "73a1ca31addbe24823f0494f0f26ab74d4102664",
+            "size": 175112
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/emf_compat_not_enough_animations_fabric_26.3_1.2.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "7f44bfa0a1496efdef49ee4e9f28cf625bec8121",
+            "size": 112994
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/enchanted_fishing_line-1.0.1-fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "19c9cf41c96837d7756760c9c92557bbd75b9a46",
+            "size": 19510
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/enchanted_fishing_line-1.1.1-fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "bd52c669205a8e0635a6dc51a8615835d4a7b542",
+            "size": 79337
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/entity_model_features-3.3.12-26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2d076285c7e0671165fc86a827e62ce88ddcd201",
+            "size": 665386
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/entity_texture_features-7.2.7-26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "29f48f42d72007ce13b4678fac5b2ef5986879e4",
+            "size": 798322
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/entityculling-fabric-1.11.3-mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "45f47f7a067f5efd733a32767dc3d1d770678b2a",
+            "size": 1508547
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/explosive-enhancement-1.4.2-26.2.jar",
+        "historicalHashes": [
+          {
+            "sha1": "18214af634d37a211c5dd1c2d2136ee9cd2a7df7",
+            "size": 118316
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/fabric-api-0.165.2+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2e364989e3f6efb97e1dbd12d80d835c7ab8c26c",
+            "size": 1779306
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+        "historicalHashes": [
+          {
+            "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+            "size": 8142878
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/fancytoasts-1.5.1-fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "0f33f315af8c29f53aca1d92eaa13343170a16cb",
+            "size": 284356
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/freecam-fabric-1.5.0-alpha.2+mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "bc05706d31f782f40ca6a100a81f21de84fc32d0",
+            "size": 2006056
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/fwa+26.3-1.3.4.jar",
+        "historicalHashes": [
+          {
+            "sha1": "7ffbd3b0e9105a777f33127d61107fdb1ed8d514",
+            "size": 217138
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/fzzy_config-0.7.7+fix2+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "ff4a284dee01f08ae1a9cb07fcfa8e98b2391bf1",
+            "size": 2375140
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/fzzy_config-0.7.7+fix3+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "373b6365bb9f447d2810c151ec2f698ee789366f",
+            "size": 2375413
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/glowing_trims-1.0.26.3.x.jar",
+        "historicalHashes": [
+          {
+            "sha1": "03cd41bb2a22900f8e77dd156b6ee452efb01f04",
+            "size": 68229
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/guitween-3.4.2-26.3+fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "d71d70bd3af0f2b5ee994db39307551b862b181f",
+            "size": 145671
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/interactivestuff-26.3-0.8.0.jar",
+        "historicalHashes": [
+          {
+            "sha1": "07292b793a13ff6e8af6ebdc364e804d25613d70",
+            "size": 589643
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/iris-fabric-1.11.7+mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c",
+            "size": 2850938
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/jacaranda-1.0.2-fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "4fbf43ea15515aad278c77d154fa67af8d9a367c",
+            "size": 764904
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/jacaranda-1.0.7-fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "c7f348d44ecad6b3a5d536ba503bb044e681f98c",
+            "size": 873480
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/lambdynamiclights-4.13.0+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "18c8ab40f03219bfcf809a83db6e3958ed8bb866",
+            "size": 1345715
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/letmedespawn-fabric-26.3-1.26.9.2.jar",
+        "historicalHashes": [
+          {
+            "sha1": "3678d4413213897ab54e12e3e395b3801c861b05",
+            "size": 23065
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/libjf-26.3.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "8da055eec23359d5654445d81fec3189888d9d90",
+            "size": 1720205
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/lithium-fabric-0.26.3+mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2d3afe9d43bb2549e23479d8d93e644ff366bebf",
+            "size": 919892
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/modernfix-5.27.20-build.2.jar",
+        "historicalHashes": [
+          {
+            "sha1": "b63337e801fbf2cb420a049d69220c56e083f514",
+            "size": 1168784
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/modmenu-21.0.0.jar",
+        "historicalHashes": [
+          {
+            "sha1": "66ec40f1cd0c037ddca2b5fc6b4b976d479c18e8",
+            "size": 856779
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/moreculling-fabric-26.3-1.9.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2c768b910eb1cb3fcb880bcacc7dbf9c0678ce06",
+            "size": 297173
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/mru-1.0.43+26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "7e58e709188cc0648fe63bd5edf2372e2fc8c688",
+            "size": 157553
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/notenoughanimations-fabric-1.12.7-mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "34c07d208e1b7e35b9723322266eb415fd60f1bf",
+            "size": 1866974
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/packed_packs-fabric-2.3.1+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "58ea9fda3282c920796cc4d1f1dd8775fcabd9f5",
+            "size": 994655
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/particlerain-4.0.3+26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "7b77b734bc5cbfc48307a2876d5c4e1cb193444b",
+            "size": 628245
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/particular-26.3-Fabric-1.5.7.jar",
+        "historicalHashes": [
+          {
+            "sha1": "9ce277e691b7dfc23d5c0ff561e1163c55d9fc1a",
+            "size": 287956
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/placeholder-api-3.2.0+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "4c455faa6333dbaef72cedbb91fe4a2a03176741",
+            "size": 254959
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/polytone-26.3-6.8.6-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "8762bac6ce639a519884d8dd686ac78642329cca",
+            "size": 1681327
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/punchy-3.1b-fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "6f8d04aa8225ce7921380547256cb080afd6d469",
+            "size": 3806532
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/punchy-3.2b-fabric-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "0b2856ce0b550391a1ce04186cee4f08a90e32ed",
+            "size": 5100736
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/puzzle-fabric-2.3.1+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "323a50c8f8385d366985d1e67f73d3c595199448",
+            "size": 97291
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/real-arrow-tip-0.3.1+mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "a28b0b90a96059bd57bc822789b5ca05a4d8f1a2",
+            "size": 43653
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/replaymod-26.3-2.6.28.jar",
+        "historicalHashes": [
+          {
+            "sha1": "6e6cc19cb5b5a88c2c37dfe567c3d36685ba591b",
+            "size": 15762969
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/respackopts-26.3.0.jar",
+        "historicalHashes": [
+          {
+            "sha1": "57aaafb29cac9fc0f17fed16124fa9e42fb7c65d",
+            "size": 944457
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/rsls-1.4.0.jar",
+        "historicalHashes": [
+          {
+            "sha1": "60a95072fa946fa23eec1927b8370593e89d1fd8",
+            "size": 51298
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/servercore-fabric-1.5.20+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "ec5fdf4798e29e483fa861dead101b0d9d6d72cb",
+            "size": 901416
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/shatterlib-fabric-0.7.0-beta.5+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "aa8f665090411c55be93d86af5ed87eba78d9771",
+            "size": 419976
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/skyboxify-3.4+26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "b24b18f87c6301aef4812f6d0e769b2d7c7bbd1f",
+            "size": 306236
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/smoothscroll-3.0.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "4ff76e0c42aa1e7ad46e42de2902a429fef4c810",
+            "size": 105302
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/smoothswapping-0.9.11-26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2c58662fe1873bb084cfd949e69ce66e232998cb",
+            "size": 67614
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/sodium-extra-fabric-0.9.4+mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "ff2056f222b751fe161123e71e55afd5b2f41da4",
+            "size": 465553
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/sodium-fabric-0.9.2+mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283",
+            "size": 1908068
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/softimprints-fabric-26.3-2.8.01.jar",
+        "historicalHashes": [
+          {
+            "sha1": "a52448cd11281b80b9c61ca35e9002effea01429",
+            "size": 1028906
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/sound-physics-remastered-fabric-1.5.1+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "6259b275cda55f802cdb898729e88fd33f437310",
+            "size": 201641
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/soundculling-2.0.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "2de5886fccd7ba979fae72dc411b7995c6e7ab02",
+            "size": 76250
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/sounds-2.6.0+26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "77a7f6a76045979687f60cdf3766767ff0d1a977",
+            "size": 8143246
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/swinginglanterns-fabric-26.3-2.1.0.jar",
+        "historicalHashes": [
+          {
+            "sha1": "93739293bf370aad059f43bd76fcdbc60f6847c6",
+            "size": 1911658
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "TOMBSTONE"
+      },
+      {
+        "logicalPath": "mods/takeaseat-1.0.4-26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "50edd19b69939827bda14635be52cf12f6f2827b",
+            "size": 1052387
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/tightfire-26.3-1.0-SNAPSHOT.jar",
+        "historicalHashes": [
+          {
+            "sha1": "88d58e7b231b2bb8460f390d1a2b72262dd2a7cb",
+            "size": 10036
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/tlib-fabric-1.5.0-26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "d648d0821cd875539d4ba25b181fca0ae827d986",
+            "size": 231814
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/touch_n_motion_fabric_26.3_1.0.4.jar",
+        "historicalHashes": [
+          {
+            "sha1": "22064c9c06a1311a42faccec2430279b8e52d3f0",
+            "size": 994589
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/twod_projectiles-fabric-26.3-1.1.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "de9e779395d09534d04a819c19eabbd27b0ef79a",
+            "size": 722042
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/visuality-0.7.15+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "9c6c1554114150464716b8a82da8a8872ea3db8e",
+            "size": 81970
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/vmp-fabric-mc26.3-0.2.0+beta.7.238-all.jar",
+        "historicalHashes": [
+          {
+            "sha1": "ef7581bcd175eda07e2ebff0ddfd3094aa36026b",
+            "size": 409480
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/wakes-26.3-Fabric-1.4.1.jar",
+        "historicalHashes": [
+          {
+            "sha1": "e65dd21678ecd4e2ea6043258f472f1133f84d88",
+            "size": 196522
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/waveycapes-fabric-1.11.2-mc26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "58981c8cb977416472377f1e9f3accdc3c0bd739",
+            "size": 1771311
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
+        "historicalHashes": [
+          {
+            "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+            "size": 1125377
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/zconfig-1.0.0+26.x.jar",
+        "historicalHashes": [
+          {
+            "sha1": "91dab4f25559cf79d493177fbe0a50c4083a27cb",
+            "size": 405423
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/zfastnoise-1.1.2+26.3.jar",
+        "historicalHashes": [
+          {
+            "sha1": "e8a325192fbe976e04795f45d7062f1241648a5e",
+            "size": 45725
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      },
+      {
+        "logicalPath": "mods/zoomify-2.17.0+mc26.3-universal.jar",
+        "historicalHashes": [
+          {
+            "sha1": "7f18090fea4a2ddae01e032d09629d14fa381d3f",
+            "size": 579146
+          }
+        ],
+        "historicalGroupIds": [
+          "main"
+        ],
+        "currentStatus": "PRESENT"
+      }
+    ],
+    "digest": "245c3ec485264b05c37efbc036cc8913fccb4970"
+  },
+  "policy": {
+    "modpackId": "iz9dnzr",
+    "modpackName": "",
+    "automodpackVersion": "5.0.0-rc.7",
+    "loader": "fabric",
+    "loaderVersion": "0.19.5",
+    "mcVersion": "26.3",
+    "categories": {
+      "General": {
+        "main": {
+          "displayName": "",
+          "description": "Core modpack files",
+          "required": true,
+          "defaultSelected": true,
+          "breaksWith": [],
+          "requires": [],
+          "compatiblePlatforms": [],
+          "files": {
+            "mods/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar": {
+              "size": "84825097",
+              "type": "mod",
+              "editable": false,
+              "sha1": "fff553cf5aef69026b1b25d1435da39e9097a2f3",
+              "murmur": "3767066155"
+            },
+            "mods/AsyncParticles-26.3.2.1+26.3.jar": {
+              "size": "1310383",
+              "type": "mod",
+              "editable": false,
+              "sha1": "1d3c4b461405355f3ec8f9e1d2d1db2a91f7b96e",
+              "murmur": "832329658"
+            },
+            "mods/BetterF3-20.0.0-Fabric-26.3.jar": {
+              "size": "719577",
+              "type": "mod",
+              "editable": false,
+              "sha1": "418b70684cf0e5a48c861216c86ae97949bc39f7",
+              "murmur": "2700645937"
+            },
+            "mods/CameraOverhaul-v2.1.2-fabric+mc[26.3-plus].jar": {
+              "size": "137233",
+              "type": "mod",
+              "editable": false,
+              "sha1": "75bf51226af0323b851efe9dce441d606630288f",
+              "murmur": "2297496114"
+            },
+            "mods/Controlling-fabric-26.3-26.3.3.jar": {
+              "size": "86861",
+              "type": "mod",
+              "editable": false,
+              "sha1": "232a2b50b30b9922be9074a82e74f7424d885e33",
+              "murmur": "1104930837"
+            },
+            "mods/CreativeCore_FABRIC_v2.14.16_mc26.3.jar": {
+              "size": "1387375",
+              "type": "mod",
+              "editable": false,
+              "sha1": "80a0fc2ac1269e037b044dc70b416a6e7a625647",
+              "murmur": "924542231"
+            },
+            "mods/DetailArmorBarReconstructed-5.3.2-26.3-fabric.jar": {
+              "size": "130087",
+              "type": "mod",
+              "editable": false,
+              "sha1": "eca7889240793fca4479b784e8461b8493239b67",
+              "murmur": "732039393"
+            },
+            "mods/EclipseUI-fabric-1.0.5-fabric-26.3.jar": {
+              "size": "1515518",
+              "type": "mod",
+              "editable": false,
+              "sha1": "1a1fb1dba40e50912684e0745e2363e4ca49d104",
+              "murmur": "2179038721"
+            },
+            "mods/Flashback-0.43.6-for-MC26.3.jar": {
+              "size": "201008177",
+              "type": "mod",
+              "editable": false,
+              "sha1": "4fd7d2d677332f58b00107b27615379eadc6cfcb",
+              "murmur": "815408430"
+            },
+            "mods/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar": {
+              "size": "609574",
+              "type": "mod",
+              "editable": false,
+              "sha1": "a0d802d2cb010a5054c72f1ccf248433b6e0bafb",
+              "murmur": "3492800347"
+            },
+            "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar": {
+              "size": "99586",
+              "type": "mod",
+              "editable": false,
+              "sha1": "f565bbeb201f2305e81761429d3f1f47e1c3a321",
+              "murmur": "3628926884"
+            },
+            "mods/InventoryParticles-3.3.0+26.3+fabric.jar": {
+              "size": "1752422",
+              "type": "mod",
+              "editable": false,
+              "sha1": "6fd4e3c9b0d61df87f1e02d6cbc5d58046d097a7",
+              "murmur": "603241737"
+            },
+            "mods/Ksyxis-1.4.6.jar": {
+              "size": "23873",
+              "type": "mod",
+              "editable": false,
+              "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
+              "murmur": "1198182293"
+            },
+            "mods/LeadPhysics-1.0.0.jar": {
+              "size": "1106439",
+              "type": "mod",
+              "editable": false,
+              "sha1": "85e88db1d670a973bc9d6ed12dc228a40d32d7fe",
+              "murmur": "1769875659"
+            },
+            "mods/MossyLib-1.6.0+26.3+fabric.jar": {
+              "size": "183643",
+              "type": "mod",
+              "editable": false,
+              "sha1": "48facdb59d1a9b924c88123885671bc7d64388ba",
+              "murmur": "1421167091"
+            },
+            "mods/NoChatReports-FABRIC-26.3-v2.21.0.jar": {
+              "size": "239561",
+              "type": "mod",
+              "editable": false,
+              "sha1": "ed49e6780f20fcad080a211f8163c9d130ebdd34",
+              "murmur": "1099979208"
+            },
+            "mods/OneConfig-26.3-fabric-1.7.1.jar": {
+              "size": "12848871",
+              "type": "mod",
+              "editable": false,
+              "sha1": "440a33818b105476f51e312bd2235678cbaf96bb",
+              "murmur": "973975486"
+            },
+            "mods/ParticleEffects-1.6.0+26.3+fabric.jar": {
+              "size": "314827",
+              "type": "mod",
+              "editable": false,
+              "sha1": "3c4b4e119f8534e21e030ac4fee04c6f4e1d95ab",
+              "murmur": "2491237866"
+            },
+            "mods/Perception-FABRIC-0.1.6.1+26.3.jar": {
+              "size": "80356",
+              "type": "mod",
+              "editable": false,
+              "sha1": "4e0aa2a34e0aed4e59a5db6213f7e04db981f08f",
+              "murmur": "2790151389"
+            },
+            "mods/PlayerAnimationLibMerged-1.2.8+mc.26.3.jar": {
+              "size": "406793",
+              "type": "mod",
+              "editable": false,
+              "sha1": "e878fad023249fb2e039ddc6ce67821e1ba22960",
+              "murmur": "2060015532"
+            },
+            "mods/PresenceFootsteps-1.14.0+26.3.jar": {
+              "size": "5760504",
+              "type": "mod",
+              "editable": false,
+              "sha1": "2747a6c39d42ef4024a26bb43fc17be5f1eb86b5",
+              "murmur": "271605806"
+            },
+            "mods/Ripple-1.2.5-26.3.jar": {
+              "size": "51882",
+              "type": "mod",
+              "editable": false,
+              "sha1": "2448fd1e45b8b52f45a83a571a8ccd0f06ba8c37",
+              "murmur": "288111386"
+            },
+            "mods/Searchables-fabric-26.3-1.0.3.jar": {
+              "size": "79857",
+              "type": "mod",
+              "editable": false,
+              "sha1": "2712ba020dd0d373fb39c399c89497340e290117",
+              "murmur": "3920758043"
+            },
+            "mods/ShoulderSurfing-Fabric-26.3-5.3.1.jar": {
+              "size": "386421",
+              "type": "mod",
+              "editable": false,
+              "sha1": "e985bc7235a9854e3bb179299b53241ecdbbe396",
+              "murmur": "685639578"
+            },
+            "mods/SubtleEffects-fabric-26.3-1.15.1-hotfix.1.jar": {
+              "size": "3513791",
+              "type": "mod",
+              "editable": false,
+              "sha1": "ae6b7673be9b98c2c663794386d3fc339da9bd24",
+              "murmur": "828532964"
+            },
+            "mods/aitk-1.2.2-fabric+26.3.jar": {
+              "size": "33102",
+              "type": "mod",
+              "editable": false,
+              "sha1": "3341b8f43aba9a21e701be8e150bc2d480acb53b",
+              "murmur": "2809022104"
+            },
+            "mods/almanac-fabric-26.3-1.26.10.1.jar": {
+              "size": "1028094",
+              "type": "mod",
+              "editable": false,
+              "sha1": "17aff6842e13a10fd09816497135edf82879c937",
+              "murmur": "1210792671"
+            },
+            "mods/architectury-fabric-22.0.3.jar": {
+              "size": "622449",
+              "type": "mod",
+              "editable": false,
+              "sha1": "7d72ecc77151be1edbf8ce3e72fc7e2370b57006",
+              "murmur": "814883691"
+            },
+            "mods/atmospherics-2.6.6-mc-26.3.jar": {
+              "size": "3106443",
+              "type": "mod",
+              "editable": false,
+              "sha1": "bc4fcb49efc8027bc017a47750a3dbcc60f8fac8",
+              "murmur": "1830496324"
+            },
+            "mods/baguettelib-26.3-Fabric-2.0.7.jar": {
+              "size": "106523",
+              "type": "mod",
+              "editable": false,
+              "sha1": "03280769d514b26055ec0c4f11cb77fb6df020c9",
+              "murmur": "3902617314"
+            },
+            "mods/bbe-fabric-1.4.0+mc26.3-mod.jar": {
+              "size": "207605",
+              "type": "mod",
+              "editable": false,
+              "sha1": "ef6cb9b2a7c2074e35a5994953f773e043070df3",
+              "murmur": "3480574215"
+            },
+            "mods/betterf1-fabric-26.3-1.3.jar": {
+              "size": "23045",
+              "type": "mod",
+              "editable": false,
+              "sha1": "3ab870e07e7757bd9ce1521fd8123f73e823518d",
+              "murmur": "1982676442"
+            },
+            "mods/bettersmoke-0.1.2+26.3.jar": {
+              "size": "236634",
+              "type": "mod",
+              "editable": false,
+              "sha1": "e63765d142db2779ea55a1cdd28c1d6e92fe9d87",
+              "murmur": "1829136529"
+            },
+            "mods/c2me-fabric-mc26.3-0.4.2-alpha.0.116.jar": {
+              "size": "4219731",
+              "type": "mod",
+              "editable": false,
+              "sha1": "a1a40e938200dea3872a18bf5f46bad9bfab5c65",
+              "murmur": "3356942964"
+            },
+            "mods/capes-1.5.10+26.3.jar": {
+              "size": "78113",
+              "type": "mod",
+              "editable": false,
+              "sha1": "87e14543620887cab4f055ad8d033c165b9fc5b8",
+              "murmur": "2286138924"
+            },
+            "mods/chat_heads-1.3.0-fabric-26.3.jar": {
+              "size": "96823",
+              "type": "mod",
+              "editable": false,
+              "sha1": "499cae460ad0f4f7f26982b5c60870e4ffbd4462",
+              "murmur": "563598094"
+            },
+            "mods/chatanimation-fabric-1.3.3+mc26.3.jar": {
+              "size": "431862",
+              "type": "mod",
+              "editable": false,
+              "sha1": "6640621b6669e7b7fb781bfb1bd410dcff4f4fc9",
+              "murmur": "3823384578"
+            },
+            "mods/cicada-lib-0.15.3+26.3.jar": {
+              "size": "360542",
+              "type": "mod",
+              "editable": false,
+              "sha1": "5e4923c662e08c73b5cd28fe23cd8a1e54cd11ef",
+              "murmur": "4167614468"
+            },
+            "mods/cloth-config-fabric-26.3.159.jar": {
+              "size": "1135009",
+              "type": "mod",
+              "editable": false,
+              "sha1": "9a5cce069380a2047250831dcb19f4ef1b15872d",
+              "murmur": "2088979477"
+            },
+            "mods/collective-26.3.0-8.40.jar": {
+              "size": "1084228",
+              "type": "mod",
+              "editable": false,
+              "sha1": "52309c6c4d079c493a26e966a23defe74071efe5",
+              "murmur": "2660619551"
+            },
+            "mods/colorsaturation-1.3.1+26.3.jar": {
+              "size": "87413",
+              "type": "mod",
+              "editable": false,
+              "sha1": "6ebef386659013f37372d9ff660c8430125fdb48",
+              "murmur": "2249749794"
+            },
+            "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar": {
+              "size": "12066946",
+              "type": "mod",
+              "editable": false,
+              "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+              "murmur": "3404255424"
+            },
+            "mods/continuity-3.0.1+26.3.jar": {
+              "size": "1002033",
+              "type": "mod",
+              "editable": false,
+              "sha1": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb",
+              "murmur": "1805167161"
+            },
+            "mods/do_a_barrel_roll-fabric-3.8.5+26.3.jar": {
+              "size": "560685",
+              "type": "mod",
+              "editable": false,
+              "sha1": "c328a45b5b34fb1c7a7da35ae2099c8cbc8ae55c",
+              "murmur": "40467355"
+            },
+            "mods/dynamiccrosshair-9.15+26.3-fabric.jar": {
+              "size": "534473",
+              "type": "mod",
+              "editable": false,
+              "sha1": "b6692ce231f4e0b030d7bca5f728168349893c59",
+              "murmur": "963563703"
+            },
+            "mods/effectual-fabric-1.4.2-26.3.jar": {
+              "size": "328864",
+              "type": "mod",
+              "editable": false,
+              "sha1": "a90ced084060f0071bcf230dedaadfe9e6191c21",
+              "murmur": "444503689"
+            },
+            "mods/eg_particle_interactions-0.10.5+26.3-fabric.jar": {
+              "size": "998540",
+              "type": "mod",
+              "editable": false,
+              "sha1": "360c432a7f0c295f10a4e0530b6900bb85558aee",
+              "murmur": "2800670052"
+            },
+            "mods/elytratrails-1.6.9-26.3.jar": {
+              "size": "390816",
+              "type": "mod",
+              "editable": false,
+              "sha1": "2bc8ea6094851951ce0aced326ebcbc43b09405b",
+              "murmur": "470821010"
+            },
+            "mods/emf_compat_core_fabric_26.3_2.3.2.jar": {
+              "size": "175112",
+              "type": "mod",
+              "editable": false,
+              "sha1": "73a1ca31addbe24823f0494f0f26ab74d4102664",
+              "murmur": "1418143270"
+            },
+            "mods/emf_compat_not_enough_animations_fabric_26.3_1.2.1.jar": {
+              "size": "112994",
+              "type": "mod",
+              "editable": false,
+              "sha1": "7f44bfa0a1496efdef49ee4e9f28cf625bec8121",
+              "murmur": "2232567117"
+            },
+            "mods/enchanted_fishing_line-1.1.1-fabric-26.3.jar": {
+              "size": "79337",
+              "type": "mod",
+              "editable": false,
+              "sha1": "bd52c669205a8e0635a6dc51a8615835d4a7b542",
+              "murmur": "2358785192"
+            },
+            "mods/entity_model_features-3.3.12-26.3-fabric.jar": {
+              "size": "665386",
+              "type": "mod",
+              "editable": false,
+              "sha1": "2d076285c7e0671165fc86a827e62ce88ddcd201",
+              "murmur": "1329235116"
+            },
+            "mods/entity_texture_features-7.2.7-26.3-fabric.jar": {
+              "size": "798322",
+              "type": "mod",
+              "editable": false,
+              "sha1": "29f48f42d72007ce13b4678fac5b2ef5986879e4",
+              "murmur": "3855484714"
+            },
+            "mods/entityculling-fabric-1.11.3-mc26.3.jar": {
+              "size": "1508547",
+              "type": "mod",
+              "editable": false,
+              "sha1": "45f47f7a067f5efd733a32767dc3d1d770678b2a",
+              "murmur": "3881443555"
+            },
+            "mods/explosive-enhancement-1.4.2-26.2.jar": {
+              "size": "118316",
+              "type": "mod",
+              "editable": false,
+              "sha1": "18214af634d37a211c5dd1c2d2136ee9cd2a7df7",
+              "murmur": "245252793"
+            },
+            "mods/fabric-api-0.165.2+26.3.jar": {
+              "size": "1779306",
+              "type": "mod",
+              "editable": false,
+              "sha1": "2e364989e3f6efb97e1dbd12d80d835c7ab8c26c",
+              "murmur": "3955889773"
+            },
+            "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar": {
+              "size": "8142878",
+              "type": "mod",
+              "editable": false,
+              "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+              "murmur": "2797485128"
+            },
+            "mods/fancytoasts-1.5.1-fabric-26.3.jar": {
+              "size": "284356",
+              "type": "mod",
+              "editable": false,
+              "sha1": "0f33f315af8c29f53aca1d92eaa13343170a16cb",
+              "murmur": "2187105175"
+            },
+            "mods/freecam-fabric-1.5.0-alpha.2+mc26.3.jar": {
+              "size": "2006056",
+              "type": "mod",
+              "editable": false,
+              "sha1": "bc05706d31f782f40ca6a100a81f21de84fc32d0",
+              "murmur": "2809849712"
+            },
+            "mods/fwa+26.3-1.3.4.jar": {
+              "size": "217138",
+              "type": "mod",
+              "editable": false,
+              "sha1": "7ffbd3b0e9105a777f33127d61107fdb1ed8d514",
+              "murmur": "850109"
+            },
+            "mods/fzzy_config-0.7.7+fix3+26.3.jar": {
+              "size": "2375413",
+              "type": "mod",
+              "editable": false,
+              "sha1": "373b6365bb9f447d2810c151ec2f698ee789366f",
+              "murmur": "4229460235"
+            },
+            "mods/glowing_trims-1.0.26.3.x.jar": {
+              "size": "68229",
+              "type": "mod",
+              "editable": false,
+              "sha1": "03cd41bb2a22900f8e77dd156b6ee452efb01f04",
+              "murmur": "3093050586"
+            },
+            "mods/guitween-3.4.2-26.3+fabric.jar": {
+              "size": "145671",
+              "type": "mod",
+              "editable": false,
+              "sha1": "d71d70bd3af0f2b5ee994db39307551b862b181f",
+              "murmur": "2308786940"
+            },
+            "mods/interactivestuff-26.3-0.8.0.jar": {
+              "size": "589643",
+              "type": "mod",
+              "editable": false,
+              "sha1": "07292b793a13ff6e8af6ebdc364e804d25613d70",
+              "murmur": "3971166523"
+            },
+            "mods/iris-fabric-1.11.7+mc26.3.jar": {
+              "size": "2850938",
+              "type": "mod",
+              "editable": false,
+              "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c",
+              "murmur": "3616488649"
+            },
+            "mods/jacaranda-1.0.7-fabric-26.3.jar": {
+              "size": "873480",
+              "type": "mod",
+              "editable": false,
+              "sha1": "c7f348d44ecad6b3a5d536ba503bb044e681f98c",
+              "murmur": "318672298"
+            },
+            "mods/lambdynamiclights-4.13.0+26.3.jar": {
+              "size": "1345715",
+              "type": "mod",
+              "editable": false,
+              "sha1": "18c8ab40f03219bfcf809a83db6e3958ed8bb866",
+              "murmur": "3951184782"
+            },
+            "mods/libjf-26.3.1.jar": {
+              "size": "1720205",
+              "type": "mod",
+              "editable": false,
+              "sha1": "8da055eec23359d5654445d81fec3189888d9d90",
+              "murmur": "1989654290"
+            },
+            "mods/lithium-fabric-0.26.3+mc26.3.jar": {
+              "size": "919892",
+              "type": "mod",
+              "editable": false,
+              "sha1": "2d3afe9d43bb2549e23479d8d93e644ff366bebf",
+              "murmur": "2373116841"
+            },
+            "mods/modernfix-5.27.20-build.2.jar": {
+              "size": "1168784",
+              "type": "mod",
+              "editable": false,
+              "sha1": "b63337e801fbf2cb420a049d69220c56e083f514",
+              "murmur": "314258406"
+            },
+            "mods/modmenu-21.0.0.jar": {
+              "size": "856779",
+              "type": "mod",
+              "editable": false,
+              "sha1": "66ec40f1cd0c037ddca2b5fc6b4b976d479c18e8",
+              "murmur": "109305423"
+            },
+            "mods/moreculling-fabric-26.3-1.9.1.jar": {
+              "size": "297173",
+              "type": "mod",
+              "editable": false,
+              "sha1": "2c768b910eb1cb3fcb880bcacc7dbf9c0678ce06",
+              "murmur": "4213347093"
+            },
+            "mods/mru-1.0.43+26.3-fabric.jar": {
+              "size": "157553",
+              "type": "mod",
+              "editable": false,
+              "sha1": "7e58e709188cc0648fe63bd5edf2372e2fc8c688",
+              "murmur": "2137777831"
+            },
+            "mods/notenoughanimations-fabric-1.12.7-mc26.3.jar": {
+              "size": "1866974",
+              "type": "mod",
+              "editable": false,
+              "sha1": "34c07d208e1b7e35b9723322266eb415fd60f1bf",
+              "murmur": "2849298134"
+            },
+            "mods/packed_packs-fabric-2.3.1+26.3.jar": {
+              "size": "994655",
+              "type": "mod",
+              "editable": false,
+              "sha1": "58ea9fda3282c920796cc4d1f1dd8775fcabd9f5",
+              "murmur": "2025319320"
+            },
+            "mods/particlerain-4.0.3+26.3-fabric.jar": {
+              "size": "628245",
+              "type": "mod",
+              "editable": false,
+              "sha1": "7b77b734bc5cbfc48307a2876d5c4e1cb193444b",
+              "murmur": "1177022582"
+            },
+            "mods/particular-26.3-Fabric-1.5.7.jar": {
+              "size": "287956",
+              "type": "mod",
+              "editable": false,
+              "sha1": "9ce277e691b7dfc23d5c0ff561e1163c55d9fc1a",
+              "murmur": "3342458726"
+            },
+            "mods/placeholder-api-3.2.0+26.3.jar": {
+              "size": "254959",
+              "type": "mod",
+              "editable": false,
+              "sha1": "4c455faa6333dbaef72cedbb91fe4a2a03176741",
+              "murmur": "1566414799"
+            },
+            "mods/polytone-26.3-6.8.6-fabric.jar": {
+              "size": "1681327",
+              "type": "mod",
+              "editable": false,
+              "sha1": "8762bac6ce639a519884d8dd686ac78642329cca",
+              "murmur": "3843698222"
+            },
+            "mods/punchy-3.2b-fabric-26.3.jar": {
+              "size": "5100736",
+              "type": "mod",
+              "editable": false,
+              "sha1": "0b2856ce0b550391a1ce04186cee4f08a90e32ed",
+              "murmur": "3302502940"
+            },
+            "mods/puzzle-fabric-2.3.1+26.3.jar": {
+              "size": "97291",
+              "type": "mod",
+              "editable": false,
+              "sha1": "323a50c8f8385d366985d1e67f73d3c595199448",
+              "murmur": "2165301335"
+            },
+            "mods/real-arrow-tip-0.3.1+mc26.3.jar": {
+              "size": "43653",
+              "type": "mod",
+              "editable": false,
+              "sha1": "a28b0b90a96059bd57bc822789b5ca05a4d8f1a2",
+              "murmur": "1799592941"
+            },
+            "mods/replaymod-26.3-2.6.28.jar": {
+              "size": "15762969",
+              "type": "mod",
+              "editable": false,
+              "sha1": "6e6cc19cb5b5a88c2c37dfe567c3d36685ba591b",
+              "murmur": "602359900"
+            },
+            "mods/respackopts-26.3.0.jar": {
+              "size": "944457",
+              "type": "mod",
+              "editable": false,
+              "sha1": "57aaafb29cac9fc0f17fed16124fa9e42fb7c65d",
+              "murmur": "2803678368"
+            },
+            "mods/rsls-1.4.0.jar": {
+              "size": "51298",
+              "type": "mod",
+              "editable": false,
+              "sha1": "60a95072fa946fa23eec1927b8370593e89d1fd8",
+              "murmur": "3871554338"
+            },
+            "mods/servercore-fabric-1.5.20+26.3.jar": {
+              "size": "901416",
+              "type": "mod",
+              "editable": false,
+              "sha1": "ec5fdf4798e29e483fa861dead101b0d9d6d72cb",
+              "murmur": "2572745953"
+            },
+            "mods/shatterlib-fabric-0.7.0-beta.5+26.3.jar": {
+              "size": "419976",
+              "type": "mod",
+              "editable": false,
+              "sha1": "aa8f665090411c55be93d86af5ed87eba78d9771",
+              "murmur": "540313928"
+            },
+            "mods/skyboxify-3.4+26.3-fabric.jar": {
+              "size": "306236",
+              "type": "mod",
+              "editable": false,
+              "sha1": "b24b18f87c6301aef4812f6d0e769b2d7c7bbd1f",
+              "murmur": "4269110092"
+            },
+            "mods/smoothscroll-3.0.1.jar": {
+              "size": "105302",
+              "type": "mod",
+              "editable": false,
+              "sha1": "4ff76e0c42aa1e7ad46e42de2902a429fef4c810",
+              "murmur": "494036472"
+            },
+            "mods/smoothswapping-0.9.11-26.3-fabric.jar": {
+              "size": "67614",
+              "type": "mod",
+              "editable": false,
+              "sha1": "2c58662fe1873bb084cfd949e69ce66e232998cb",
+              "murmur": "1968614439"
+            },
+            "mods/sodium-extra-fabric-0.9.4+mc26.3.jar": {
+              "size": "465553",
+              "type": "mod",
+              "editable": false,
+              "sha1": "ff2056f222b751fe161123e71e55afd5b2f41da4",
+              "murmur": "464294408"
+            },
+            "mods/sodium-fabric-0.9.2+mc26.3.jar": {
+              "size": "1908068",
+              "type": "mod",
+              "editable": false,
+              "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283",
+              "murmur": "3569614703"
+            },
+            "mods/softimprints-fabric-26.3-2.8.01.jar": {
+              "size": "1028906",
+              "type": "mod",
+              "editable": false,
+              "sha1": "a52448cd11281b80b9c61ca35e9002effea01429",
+              "murmur": "1291325435"
+            },
+            "mods/sound-physics-remastered-fabric-1.5.1+26.3.jar": {
+              "size": "201641",
+              "type": "mod",
+              "editable": false,
+              "sha1": "6259b275cda55f802cdb898729e88fd33f437310",
+              "murmur": "2189639115"
+            },
+            "mods/sounds-2.6.0+26.3-fabric.jar": {
+              "size": "8143246",
+              "type": "mod",
+              "editable": false,
+              "sha1": "77a7f6a76045979687f60cdf3766767ff0d1a977",
+              "murmur": "2602269694"
+            },
+            "mods/takeaseat-1.0.4-26.3-fabric.jar": {
+              "size": "1052387",
+              "type": "mod",
+              "editable": false,
+              "sha1": "50edd19b69939827bda14635be52cf12f6f2827b",
+              "murmur": "1252991603"
+            },
+            "mods/tightfire-26.3-1.0-SNAPSHOT.jar": {
+              "size": "10036",
+              "type": "mod",
+              "editable": false,
+              "sha1": "88d58e7b231b2bb8460f390d1a2b72262dd2a7cb",
+              "murmur": "2091882252"
+            },
+            "mods/tlib-fabric-1.5.0-26.3.jar": {
+              "size": "231814",
+              "type": "mod",
+              "editable": false,
+              "sha1": "d648d0821cd875539d4ba25b181fca0ae827d986",
+              "murmur": "307795607"
+            },
+            "mods/touch_n_motion_fabric_26.3_1.0.4.jar": {
+              "size": "994589",
+              "type": "mod",
+              "editable": false,
+              "sha1": "22064c9c06a1311a42faccec2430279b8e52d3f0",
+              "murmur": "1314101174"
+            },
+            "mods/twod_projectiles-fabric-26.3-1.1.1.jar": {
+              "size": "722042",
+              "type": "mod",
+              "editable": false,
+              "sha1": "de9e779395d09534d04a819c19eabbd27b0ef79a",
+              "murmur": "3822727497"
+            },
+            "mods/visuality-0.7.15+26.3.jar": {
+              "size": "81970",
+              "type": "mod",
+              "editable": false,
+              "sha1": "9c6c1554114150464716b8a82da8a8872ea3db8e",
+              "murmur": "2200085517"
+            },
+            "mods/vmp-fabric-mc26.3-0.2.0+beta.7.238-all.jar": {
+              "size": "409480",
+              "type": "mod",
+              "editable": false,
+              "sha1": "ef7581bcd175eda07e2ebff0ddfd3094aa36026b",
+              "murmur": "2793558688"
+            },
+            "mods/wakes-26.3-Fabric-1.4.1.jar": {
+              "size": "196522",
+              "type": "mod",
+              "editable": false,
+              "sha1": "e65dd21678ecd4e2ea6043258f472f1133f84d88",
+              "murmur": "33982989"
+            },
+            "mods/waveycapes-fabric-1.11.2-mc26.3.jar": {
+              "size": "1771311",
+              "type": "mod",
+              "editable": false,
+              "sha1": "58981c8cb977416472377f1e9f3accdc3c0bd739",
+              "murmur": "2484710406"
+            },
+            "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar": {
+              "size": "1125377",
+              "type": "mod",
+              "editable": false,
+              "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+              "murmur": "2332865098"
+            },
+            "mods/zconfig-1.0.0+26.x.jar": {
+              "size": "405423",
+              "type": "mod",
+              "editable": false,
+              "sha1": "91dab4f25559cf79d493177fbe0a50c4083a27cb",
+              "murmur": "1511252363"
+            },
+            "mods/zfastnoise-1.1.2+26.3.jar": {
+              "size": "45725",
+              "type": "mod",
+              "editable": false,
+              "sha1": "e8a325192fbe976e04795f45d7062f1241648a5e",
+              "murmur": "1436821375"
+            },
+            "mods/zoomify-2.17.0+mc26.3-universal.jar": {
+              "size": "579146",
+              "type": "mod",
+              "editable": false,
+              "sha1": "7f18090fea4a2ddae01e032d09629d14fa381d3f",
+              "murmur": "4181508137"
+            }
+          }
+        }
+      }
+    }
+  }
+}

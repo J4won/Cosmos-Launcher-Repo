@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "enchanted_fishing_line"
+  ],
+  "hash": "bd52c669205a8e0635a6dc51a8615835d4a7b542",
+  "version": "1.1.1",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "enchanted_fishing_line",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

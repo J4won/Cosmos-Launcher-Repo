@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "twod_projectiles"
+  ],
+  "hash": "de9e779395d09534d04a819c19eabbd27b0ef79a",
+  "version": "1.1.1",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "twod_projectiles",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

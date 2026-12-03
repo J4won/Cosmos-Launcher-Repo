@@ -1,0 +1,55 @@
+{
+  "isMod": true,
+  "IDs": [
+    "waveycapes"
+  ],
+  "hash": "58981c8cb977416472377f1e9f3accdc3c0bd739",
+  "version": "1.11.2",
+  "deps": [
+    "minecraft",
+    "fabric-api"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "transition"
+      ],
+      "version": "1.0.25",
+      "deps": [
+        "minecraft",
+        "fabric-api"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/TRansition-1.0.25-26.3-fabric-SNAPSHOT.jar",
+      "id": "transition",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "trender"
+      ],
+      "version": "1.0.17",
+      "deps": [
+        "minecraft",
+        "fabric-api"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/TRender-1.0.17-26.3-fabric-SNAPSHOT.jar",
+      "id": "trender",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "waveycapes",
+  "services": [],
+  "environment": "UNIVERSAL",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

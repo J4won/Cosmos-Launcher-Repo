@@ -1,0 +1,21 @@
+{
+  "isMod": true,
+  "IDs": [
+    "inventory_particles"
+  ],
+  "hash": "6fd4e3c9b0d61df87f1e02d6cbc5d58046d097a7",
+  "version": "3.3.0+26.3+fabric",
+  "deps": [
+    "mossylib",
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "inventory_particles",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

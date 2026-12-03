@@ -1,0 +1,522 @@
+{
+  "isMod": true,
+  "IDs": [
+    "c2me"
+  ],
+  "hash": "a1a40e938200dea3872a18bf5f46bad9bfab5c65",
+  "version": "0.4.2-alpha.0.116+26.3",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader",
+    "c2me-base"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-threading-lighting"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base",
+        "c2me-fixes-general-threading-issues"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-threading-lighting-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-threading-lighting",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-base"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-base-mc26.3-0.4.2-alpha.0.116-all.jar",
+      "id": "c2me-base",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-rewrites-chunk-serializer"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-rewrites-chunk-serializer-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-rewrites-chunk-serializer",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "io_reactivex_rxjava3_rxjava"
+      ],
+      "version": "3.1.12",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/rxjava-3.1.12.jar",
+      "id": "io_reactivex_rxjava3_rxjava",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "mixinsquared"
+      ],
+      "version": "0.3.7-beta.1",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinsquared-fabric-0.3.7-beta.1.jar",
+      "id": "mixinsquared",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-fixes-worldgen-vanilla-bugs"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-fixes-worldgen-vanilla-bugs-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-fixes-worldgen-vanilla-bugs",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_github_ben-manes_caffeine_caffeine"
+      ],
+      "version": "3.2.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/caffeine-3.2.1.jar",
+      "id": "com_github_ben-manes_caffeine_caffeine",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-rewrites-chunkio"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-rewrites-chunkio-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-rewrites-chunkio",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-notickvd"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "c2me-rewrites-chunk-system",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-notickvd-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-notickvd",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-opts-natives-math"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-opts-natives-math-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-opts-natives-math",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-opts-scheduling"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-opts-scheduling-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-opts-scheduling",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-opts-worldgen-vanilla"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "c2me-opts-worldgen-general",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-opts-worldgen-vanilla-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-opts-worldgen-vanilla",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-opts-allocs"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-opts-allocs-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-opts-allocs",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-fixes-general-threading-issues"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-fixes-general-threading-issues-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-fixes-general-threading-issues",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-opts-chunkio"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-opts-chunkio-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-opts-chunkio",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jctools_jctools-core"
+      ],
+      "version": "4.0.5",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/jctools-core-4.0.5.jar",
+      "id": "org_jctools_jctools-core",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-opts-math"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-opts-math-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-opts-math",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_reactivestreams_reactive-streams"
+      ],
+      "version": "1.0.4",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/reactive-streams-1.0.4.jar",
+      "id": "org_reactivestreams_reactive-streams",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-opts-worldgen-general"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-opts-worldgen-general-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-opts-worldgen-general",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-fixes-worldgen-threading-issues"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base",
+        "c2me-fixes-general-threading-issues"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-fixes-worldgen-threading-issues-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-fixes-worldgen-threading-issues",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-fixes-chunkio-threading-issues"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-fixes-chunkio-threading-issues-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-fixes-chunkio-threading-issues",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_objecthunter_exp4j"
+      ],
+      "version": "0.4.8",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/exp4j-0.4.8.jar",
+      "id": "net_objecthunter_exp4j",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_ibm_async_asyncutil"
+      ],
+      "version": "0.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/asyncutil-0.1.0.jar",
+      "id": "com_ibm_async_asyncutil",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-client-uncapvd"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-client-uncapvd-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-client-uncapvd",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_core"
+      ],
+      "version": "3.6.5",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/core-3.6.5.jar",
+      "id": "com_electronwill_night-config_core",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-server-utils"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-server-utils-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-server-utils",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "c2me-rewrites-chunk-system"
+      ],
+      "version": "0.4.2-alpha.0.116+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "c2me-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/c2me-fabric-rewrites-chunk-system-mc26.3-0.4.2-alpha.0.116.jar",
+      "id": "c2me-rewrites-chunk-system",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_toml"
+      ],
+      "version": "3.6.5",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/toml-3.6.5.jar",
+      "id": "com_electronwill_night-config_toml",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "c2me",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

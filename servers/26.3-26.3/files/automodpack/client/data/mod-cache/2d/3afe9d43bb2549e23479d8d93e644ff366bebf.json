@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "lithium"
+  ],
+  "hash": "2d3afe9d43bb2549e23479d8d93e644ff366bebf",
+  "version": "0.26.3+mc26.3",
+  "deps": [
+    "minecraft",
+    "mixinextras",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "lithium",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

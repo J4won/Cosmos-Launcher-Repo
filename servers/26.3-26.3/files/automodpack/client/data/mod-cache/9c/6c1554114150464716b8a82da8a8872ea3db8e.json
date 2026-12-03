@@ -1,0 +1,21 @@
+{
+  "isMod": true,
+  "IDs": [
+    "visuality"
+  ],
+  "hash": "9c6c1554114150464716b8a82da8a8872ea3db8e",
+  "version": "0.7.15+26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "cloth-config"
+  ],
+  "nestedMods": [],
+  "id": "visuality",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

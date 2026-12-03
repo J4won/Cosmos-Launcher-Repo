@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "real-arrow-tip"
+  ],
+  "hash": "a28b0b90a96059bd57bc822789b5ca05a4d8f1a2",
+  "version": "0.3.1+mc26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "real-arrow-tip",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

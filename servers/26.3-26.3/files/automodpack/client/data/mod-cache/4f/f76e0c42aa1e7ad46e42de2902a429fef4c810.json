@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "smoothscroll"
+  ],
+  "hash": "4ff76e0c42aa1e7ad46e42de2902a429fef4c810",
+  "version": "3.0.1",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "smoothscroll",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

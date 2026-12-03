@@ -1,0 +1,40 @@
+{
+  "isMod": true,
+  "IDs": [
+    "zfastnoise"
+  ],
+  "hash": "e8a325192fbe976e04795f45d7062f1241648a5e",
+  "version": "1.1.2+26.3",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader",
+    "zconfig"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "zfastnoise-ocl"
+      ],
+      "version": "1.0.0-beta.1+26.3",
+      "deps": [
+        "minecraft",
+        "java",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/zfastnoise-ocl-1.0.0-beta.1+26.3.jar",
+      "id": "zfastnoise-ocl",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "zfastnoise",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

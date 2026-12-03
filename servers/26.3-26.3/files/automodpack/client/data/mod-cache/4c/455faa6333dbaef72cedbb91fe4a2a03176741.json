@@ -1,0 +1,18 @@
+{
+  "isMod": true,
+  "IDs": [
+    "placeholder-api"
+  ],
+  "hash": "4c455faa6333dbaef72cedbb91fe4a2a03176741",
+  "version": "3.2.0+26.3",
+  "deps": [
+    "minecraft",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "placeholder-api",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

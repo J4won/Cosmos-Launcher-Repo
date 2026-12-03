@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "architectury"
+  ],
+  "hash": "7d72ecc77151be1edbf8ce3e72fc7e2370b57006",
+  "version": "22.0.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "architectury",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

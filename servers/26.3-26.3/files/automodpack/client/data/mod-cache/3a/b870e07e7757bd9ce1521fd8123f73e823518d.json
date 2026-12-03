@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "betterf1"
+  ],
+  "hash": "3ab870e07e7757bd9ce1521fd8123f73e823518d",
+  "version": "1.3",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "betterf1",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

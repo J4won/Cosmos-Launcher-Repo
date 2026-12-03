@@ -1,0 +1,23 @@
+{
+  "isMod": true,
+  "IDs": [
+    "effectual"
+  ],
+  "hash": "a90ced084060f0071bcf230dedaadfe9e6191c21",
+  "version": "1.4.2-26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "tlib",
+    "architectury",
+    "cloth-config"
+  ],
+  "nestedMods": [],
+  "id": "effectual",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

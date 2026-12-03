@@ -1,0 +1,50 @@
+{
+  "isMod": true,
+  "IDs": [
+    "forgeconfigapiport"
+  ],
+  "hash": "a0d802d2cb010a5054c72f1ccf248433b6e0bafb",
+  "version": "26.3.1",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_core"
+      ],
+      "version": "3.8.4",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/core-3.8.4.jar",
+      "id": "com_electronwill_night-config_core",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_toml"
+      ],
+      "version": "3.8.4",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/toml-3.8.4.jar",
+      "id": "com_electronwill_night-config_toml",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "forgeconfigapiport",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

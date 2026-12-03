@@ -1,0 +1,98 @@
+{
+  "isMod": true,
+  "IDs": [
+    "iris"
+  ],
+  "hash": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c",
+  "version": "1.11.7+mc26.3",
+  "deps": [
+    "sodium",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-key-mapping-api-v1"
+      ],
+      "version": "2.0.8+3434d6d902",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-key-mapping-api-v1-2.0.8+3434d6d902.jar",
+      "id": "fabric-key-mapping-api-v1",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "io_github_douira_glsl-transformer"
+      ],
+      "version": "3.0.0-pre3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/glsl-transformer-3.0.0-pre3.jar",
+      "id": "io_github_douira_glsl-transformer",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_antlr_antlr4-runtime"
+      ],
+      "version": "4.13.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/antlr4-runtime-4.13.1.jar",
+      "id": "org_antlr_antlr4-runtime",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-api-base"
+      ],
+      "version": "2.0.6+fcdff87f02",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-api-base-2.0.6+fcdff87f02.jar",
+      "id": "fabric-api-base",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_anarres_jcpp"
+      ],
+      "version": "1.4.14",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/jcpp-1.4.14.jar",
+      "id": "org_anarres_jcpp",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "iris",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

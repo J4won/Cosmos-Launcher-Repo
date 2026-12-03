@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "custom_glow_enchantment_outline"
+  ],
+  "hash": "f8b4bcecc34645d4a7b9890218dde37670eaef7c",
+  "version": "1.2.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "custom_glow_enchantment_outline",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

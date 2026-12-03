@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "betterblockentities"
+  ],
+  "hash": "ef6cb9b2a7c2074e35a5994953f773e043070df3",
+  "version": "1.4.0+mc26.3",
+  "deps": [
+    "minecraft",
+    "sodium",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "betterblockentities",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

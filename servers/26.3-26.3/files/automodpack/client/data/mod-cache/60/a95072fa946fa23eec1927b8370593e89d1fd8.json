@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "rsls"
+  ],
+  "hash": "60a95072fa946fa23eec1927b8370593e89d1fd8",
+  "version": "1.4.0",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "rsls",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

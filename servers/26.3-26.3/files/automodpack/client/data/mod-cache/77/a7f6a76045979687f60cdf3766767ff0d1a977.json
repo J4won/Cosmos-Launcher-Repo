@@ -1,0 +1,22 @@
+{
+  "isMod": true,
+  "IDs": [
+    "sounds"
+  ],
+  "hash": "77a7f6a76045979687f60cdf3766767ff0d1a977",
+  "version": "2.6.0",
+  "deps": [
+    "minecraft",
+    "mru",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "yet_another_config_lib_v3"
+  ],
+  "nestedMods": [],
+  "id": "sounds",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,144 @@
+{
+  "isMod": true,
+  "IDs": [
+    "replaymod"
+  ],
+  "hash": "6e6cc19cb5b5a88c2c37dfe567c3d36685ba591b",
+  "version": "26.3-2.6.28",
+  "deps": [
+    "fabric-resource-loader-v0",
+    "fabric-networking-api-v1",
+    "fabricloader",
+    "fabric-key-mapping-api-v1"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-api-base"
+      ],
+      "version": "2.0.6+fcdff87f5d",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-api-base-2.0.6+fcdff87f5d.jar",
+      "id": "fabric-api-base",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-resource-loader-v0"
+      ],
+      "version": "3.3.26+4fc5413f5d",
+      "deps": [
+        "fabric-resource-loader-v1",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-resource-loader-v0-3.3.26+4fc5413f5d.jar",
+      "id": "fabric-resource-loader-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-key-mapping-api-v1"
+      ],
+      "version": "2.0.8+3434d6d95d",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-key-mapping-api-v1-2.0.8+3434d6d95d.jar",
+      "id": "fabric-key-mapping-api-v1",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "mixinextras",
+        "com_github_llamalad7_mixinextras"
+      ],
+      "version": "0.3.6",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinextras-fabric-0.3.6.jar",
+      "id": "mixinextras",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-networking-api-v1"
+      ],
+      "version": "6.3.9+b9b88df45d",
+      "deps": [
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-networking-api-v1-6.3.9+b9b88df45d.jar",
+      "id": "fabric-networking-api-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-resource-loader-v1"
+      ],
+      "version": "3.0.4+ba0d6c0d5d",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-resource-loader-v1-3.0.4+ba0d6c0d5d.jar",
+      "id": "fabric-resource-loader-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-screen-api-v1"
+      ],
+      "version": "5.2.4+48607d035d",
+      "deps": [
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-screen-api-v1-5.2.4+48607d035d.jar",
+      "id": "fabric-screen-api-v1",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "replaymod",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

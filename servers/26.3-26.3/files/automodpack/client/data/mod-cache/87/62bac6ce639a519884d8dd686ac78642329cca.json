@@ -1,0 +1,69 @@
+{
+  "isMod": true,
+  "IDs": [
+    "polytone"
+  ],
+  "hash": "8762bac6ce639a519884d8dd686ac78642329cca",
+  "version": "26.3-6.8.6",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "net_objecthunter_exp4j"
+      ],
+      "version": "0.4.8",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/exp4j-0.4.8.jar",
+      "id": "net_objecthunter_exp4j",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "hollowpoint_nexp"
+      ],
+      "version": "1.2.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/nexp-1.2.1.jar",
+      "id": "hollowpoint_nexp",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "codecui"
+      ],
+      "version": "26.3-1.4.7",
+      "deps": [
+        "minecraft",
+        "fabric-api",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/codecui-fabric-26.3-1.4.7.jar",
+      "id": "codecui",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "polytone",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

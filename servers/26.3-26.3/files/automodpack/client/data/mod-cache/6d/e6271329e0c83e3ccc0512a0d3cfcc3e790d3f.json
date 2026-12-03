@@ -1,0 +1,15 @@
+{
+  "isMod": true,
+  "IDs": [
+    "ksyxis"
+  ],
+  "hash": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
+  "version": "1.4.6",
+  "deps": [],
+  "nestedMods": [],
+  "id": "ksyxis",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,860 @@
+{
+  "isMod": true,
+  "IDs": [
+    "oneconfigv1",
+    "oneconfigbootstrap",
+    "oneconfig"
+  ],
+  "hash": "440a33818b105476f51e312bd2235678cbaf96bb",
+  "version": "1.7.1",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader",
+    "fabric-language-kotlin",
+    "compose-multiplatform"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_config-impl"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/config-impl-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_config-impl",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-key"
+      ],
+      "version": "4.25.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-key-4.25.0.jar",
+      "id": "net_kyori_adventure-key",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-text-serializer-ansi"
+      ],
+      "version": "4.25.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-text-serializer-ansi-4.25.0.jar",
+      "id": "net_kyori_adventure-text-serializer-ansi",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "ca_weblite_java-objc-bridge"
+      ],
+      "version": "1.2",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/java-objc-bridge-1.2.jar",
+      "id": "ca_weblite_java-objc-bridge",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-text-serializer-commons"
+      ],
+      "version": "4.25.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-text-serializer-commons-4.25.0.jar",
+      "id": "net_kyori_adventure-text-serializer-commons",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_common_common-lang"
+      ],
+      "version": "3.15.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/common-lang-3.15.3.jar",
+      "id": "com_twelvemonkeys_common_common-lang",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_common_common-image"
+      ],
+      "version": "3.15.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/common-image-3.15.3.jar",
+      "id": "com_twelvemonkeys_common_common-image",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-text-minimessage"
+      ],
+      "version": "4.25.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-text-minimessage-4.25.0.jar",
+      "id": "net_kyori_adventure-text-minimessage",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_imageio_imageio-bmp"
+      ],
+      "version": "3.15.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/imageio-bmp-3.15.3.jar",
+      "id": "com_twelvemonkeys_imageio_imageio-bmp",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_poly-compose"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/poly-compose-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_poly-compose",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_imageio_imageio-core"
+      ],
+      "version": "3.15.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/imageio-core-3.15.3.jar",
+      "id": "com_twelvemonkeys_imageio_imageio-core",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-text-serializer-json"
+      ],
+      "version": "4.25.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-text-serializer-json-4.25.0.jar",
+      "id": "net_kyori_adventure-text-serializer-json",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "hypixel-mod-api"
+      ],
+      "version": "1.0.2+build.1+mc26.1",
+      "deps": [
+        "minecraft",
+        "fabric-api",
+        "fabricloader"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "net_hypixel_mod-api"
+          ],
+          "version": "1.0.2",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/hypixel-mod-api-1.0.2+build.1+mc26.1.jar/META-INF/jars/mod-api-1.0.2.jar",
+          "id": "net_hypixel_mod-api",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/hypixel-mod-api-1.0.2+build.1+mc26.1.jar",
+      "id": "hypixel-mod-api",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_hypixel_hypixel-data"
+      ],
+      "version": "0.2.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/hypixel-data-0.2.0.jar",
+      "id": "net_hypixel_hypixel-data",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_core"
+      ],
+      "version": "3.9.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/core-3.9.0.jar",
+      "id": "com_electronwill_night-config_core",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_config"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/config-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_config",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_ansi"
+      ],
+      "version": "1.1.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/ansi-1.1.1.jar",
+      "id": "net_kyori_ansi",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_option"
+      ],
+      "version": "1.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/option-1.1.0.jar",
+      "id": "net_kyori_option",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_yaml"
+      ],
+      "version": "3.9.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/yaml-3.9.0.jar",
+      "id": "com_electronwill_night-config_yaml",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_examination-api"
+      ],
+      "version": "1.3.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/examination-api-1.3.0.jar",
+      "id": "net_kyori_examination-api",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_common_common-io"
+      ],
+      "version": "3.15.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/common-io-3.15.3.jar",
+      "id": "com_twelvemonkeys_common_common-io",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_yaml_snakeyaml"
+      ],
+      "version": "1.33",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/snakeyaml-1.33.jar",
+      "id": "org_yaml_snakeyaml",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_examination-string"
+      ],
+      "version": "1.3.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/examination-string-1.3.0.jar",
+      "id": "net_kyori_examination-string",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_notifications"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/notifications-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_notifications",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_ui"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/ui-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_ui",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_events"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/events-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_events",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_imageio_imageio-webp"
+      ],
+      "version": "3.15.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/imageio-webp-3.15.3.jar",
+      "id": "com_twelvemonkeys_imageio_imageio-webp",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-text-serializer-plain"
+      ],
+      "version": "4.25.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-text-serializer-plain-4.25.0.jar",
+      "id": "net_kyori_adventure-text-serializer-plain",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_imageio_imageio-metadata"
+      ],
+      "version": "3.15.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/imageio-metadata-3.15.3.jar",
+      "id": "com_twelvemonkeys_imageio_imageio-metadata",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-api"
+      ],
+      "version": "4.25.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-api-4.25.0.jar",
+      "id": "net_kyori_adventure-api",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-platform-api"
+      ],
+      "version": "4.4.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-platform-api-4.4.1.jar",
+      "id": "net_kyori_adventure-platform-api",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_github_bawnorton_mixinsquared_mixinsquared-common"
+      ],
+      "version": "0.3.7-beta.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinsquared-common-0.3.7-beta.1.jar",
+      "id": "com_github_bawnorton_mixinsquared_mixinsquared-common",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "adventure-platform-fabric"
+      ],
+      "version": "7.2.0",
+      "deps": [
+        "minecraft",
+        "fabric-command-api-v2",
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_adventure-text-serializer-plain"
+          ],
+          "version": "5.2.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/adventure-text-serializer-plain-5.2.0.jar",
+          "id": "net_kyori_adventure-text-serializer-plain",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_adventure-text-serializer-gson"
+          ],
+          "version": "5.2.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/adventure-text-serializer-gson-5.2.0.jar",
+          "id": "net_kyori_adventure-text-serializer-gson",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_adventure-api"
+          ],
+          "version": "5.2.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/adventure-api-5.2.0.jar",
+          "id": "net_kyori_adventure-api",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_option"
+          ],
+          "version": "1.1.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/option-1.1.0.jar",
+          "id": "net_kyori_option",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_adventure-text-serializer-ansi"
+          ],
+          "version": "5.2.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/adventure-text-serializer-ansi-5.2.0.jar",
+          "id": "net_kyori_adventure-text-serializer-ansi",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_adventure-text-serializer-json"
+          ],
+          "version": "5.2.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/adventure-text-serializer-json-5.2.0.jar",
+          "id": "net_kyori_adventure-text-serializer-json",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_adventure-text-logger-slf4j"
+          ],
+          "version": "5.2.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/adventure-text-logger-slf4j-5.2.0.jar",
+          "id": "net_kyori_adventure-text-logger-slf4j",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_adventure-key"
+          ],
+          "version": "5.2.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/adventure-key-5.2.0.jar",
+          "id": "net_kyori_adventure-key",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_adventure-platform-mod-shared"
+          ],
+          "version": "7.2.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/adventure-platform-mod-shared-7.2.0.jar",
+          "id": "net_kyori_adventure-platform-mod-shared",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_ansi"
+          ],
+          "version": "1.1.1",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/ansi-1.1.1.jar",
+          "id": "net_kyori_ansi",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "net_kyori_adventure-text-minimessage"
+          ],
+          "version": "5.2.0",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar/META-INF/jars/adventure-text-minimessage-5.2.0.jar",
+          "id": "net_kyori_adventure-text-minimessage",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/adventure-platform-fabric-7.2.0.jar",
+      "id": "adventure-platform-fabric",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_hud"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/hud-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_hud",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_internal"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/internal-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_internal",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_toml"
+      ],
+      "version": "3.9.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/toml-3.9.0.jar",
+      "id": "com_electronwill_night-config_toml",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_electronwill_night-config_json"
+      ],
+      "version": "3.9.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/json-3.9.0.jar",
+      "id": "com_electronwill_night-config_json",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-text-serializer-gson"
+      ],
+      "version": "4.25.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-text-serializer-gson-4.25.0.jar",
+      "id": "net_kyori_adventure-text-serializer-gson",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_utils"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/utils-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_utils",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "net_kyori_adventure-text-logger-slf4j"
+      ],
+      "version": "4.25.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/adventure-text-logger-slf4j-4.25.0.jar",
+      "id": "net_kyori_adventure-text-logger-slf4j",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_mod-toggles"
+      ],
+      "version": "1.0.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mod-toggles-1.0.0.jar",
+      "id": "org_polyfrost_oneconfig_mod-toggles",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_polyfrost_oneconfig_commands"
+      ],
+      "version": "1.7.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/commands-1.7.1.jar",
+      "id": "org_polyfrost_oneconfig_commands",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_commonmark_commonmark"
+      ],
+      "version": "0.32.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/commonmark-0.32.0.jar",
+      "id": "org_commonmark_commonmark",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "oneconfig",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

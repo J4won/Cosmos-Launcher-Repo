@@ -1,0 +1,42 @@
+{
+  "isMod": true,
+  "IDs": [
+    "presencefootsteps"
+  ],
+  "hash": "2747a6c39d42ef4024a26bb43fc17be5f1eb86b5",
+  "version": "1.14.0+26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "kirin"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "kirin"
+      ],
+      "version": "1.22.2+26.3",
+      "deps": [
+        "minecraft",
+        "fabric-api",
+        "java",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kirin-1.22.2+26.3.jar",
+      "id": "kirin",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "presencefootsteps",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

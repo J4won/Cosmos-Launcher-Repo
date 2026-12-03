@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "collective"
+  ],
+  "hash": "52309c6c4d079c493a26e966a23defe74071efe5",
+  "version": "8.40",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "collective",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

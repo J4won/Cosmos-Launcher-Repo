@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "fwa"
+  ],
+  "hash": "7ffbd3b0e9105a777f33127d61107fdb1ed8d514",
+  "version": "1.3.4",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "fwa",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

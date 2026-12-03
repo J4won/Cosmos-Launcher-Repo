@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "soundculling"
+  ],
+  "hash": "2de5886fccd7ba979fae72dc411b7995c6e7ab02",
+  "version": "2.0.1",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "soundculling",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

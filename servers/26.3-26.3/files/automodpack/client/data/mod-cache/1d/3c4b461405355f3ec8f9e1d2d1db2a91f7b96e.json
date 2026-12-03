@@ -1,0 +1,38 @@
+{
+  "isMod": true,
+  "IDs": [
+    "asyncparticles"
+  ],
+  "hash": "1d3c4b461405355f3ec8f9e1d2d1db2a91f7b96e",
+  "version": "26.3.2.1",
+  "deps": [
+    "minecraft",
+    "mixinextras",
+    "fabricloader",
+    "mixinsquared"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "mixinsquared"
+      ],
+      "version": "0.3.7-beta.3",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinsquared-fabric-0.3.7-beta.3.jar",
+      "id": "mixinsquared",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "asyncparticles",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

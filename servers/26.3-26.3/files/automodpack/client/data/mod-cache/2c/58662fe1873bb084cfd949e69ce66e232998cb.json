@@ -1,0 +1,18 @@
+{
+  "isMod": true,
+  "IDs": [
+    "smoothswapping"
+  ],
+  "hash": "2c58662fe1873bb084cfd949e69ce66e232998cb",
+  "version": "0.9.11",
+  "deps": [
+    "minecraft",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "smoothswapping",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

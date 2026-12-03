@@ -1,0 +1,21 @@
+{
+  "isMod": true,
+  "IDs": [
+    "guitween"
+  ],
+  "hash": "d71d70bd3af0f2b5ee994db39307551b862b181f",
+  "version": "3.4.2",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "fzzy_config"
+  ],
+  "nestedMods": [],
+  "id": "guitween",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

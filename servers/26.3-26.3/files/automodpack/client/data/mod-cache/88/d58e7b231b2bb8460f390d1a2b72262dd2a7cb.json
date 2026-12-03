@@ -1,0 +1,15 @@
+{
+  "isMod": true,
+  "IDs": [
+    "tightfire"
+  ],
+  "hash": "88d58e7b231b2bb8460f390d1a2b72262dd2a7cb",
+  "version": "1.0-SNAPSHOT",
+  "deps": [],
+  "nestedMods": [],
+  "id": "tightfire",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

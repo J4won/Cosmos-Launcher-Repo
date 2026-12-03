@@ -1,0 +1,21 @@
+{
+  "isMod": true,
+  "IDs": [
+    "capes"
+  ],
+  "hash": "87e14543620887cab4f055ad8d033c165b9fc5b8",
+  "version": "1.5.10+26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "fabric-language-kotlin"
+  ],
+  "nestedMods": [],
+  "id": "capes",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

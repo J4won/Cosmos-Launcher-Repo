@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "ambientsounds"
+  ],
+  "hash": "fff553cf5aef69026b1b25d1435da39e9097a2f3",
+  "version": "6.3.11",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader",
+    "creativecore"
+  ],
+  "nestedMods": [],
+  "id": "ambientsounds",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

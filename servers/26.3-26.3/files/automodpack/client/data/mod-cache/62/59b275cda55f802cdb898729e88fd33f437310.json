@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "sound_physics_remastered"
+  ],
+  "hash": "6259b275cda55f802cdb898729e88fd33f437310",
+  "version": "1.5.1+26.3",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "sound_physics_remastered",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "atmospherics"
+  ],
+  "hash": "bc4fcb49efc8027bc017a47750a3dbcc60f8fac8",
+  "version": "2.6.6",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "atmospherics",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

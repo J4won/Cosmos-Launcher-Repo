@@ -1,0 +1,24 @@
+{
+  "isMod": true,
+  "IDs": [
+    "jacaranda"
+  ],
+  "hash": "c7f348d44ecad6b3a5d536ba503bb044e681f98c",
+  "version": "1.0.7",
+  "deps": [
+    "minecraft",
+    "fabric-lifecycle-events-v1",
+    "fabric-resource-loader-v1",
+    "java",
+    "fabricloader",
+    "fabric-key-mapping-api-v1",
+    "fabric-api-base",
+    "fabric-rendering-v1"
+  ],
+  "nestedMods": [],
+  "id": "jacaranda",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

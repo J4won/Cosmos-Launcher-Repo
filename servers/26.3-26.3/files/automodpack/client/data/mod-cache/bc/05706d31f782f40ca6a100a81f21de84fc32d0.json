@@ -1,0 +1,145 @@
+{
+  "isMod": true,
+  "IDs": [
+    "freecam"
+  ],
+  "hash": "bc05706d31f782f40ca6a100a81f21de84fc32d0",
+  "version": "1.5.0-alpha.2",
+  "deps": [
+    "minecraft",
+    "fabric-lifecycle-events-v1",
+    "fabric-resource-loader-v1",
+    "fabricloader",
+    "fabric-key-mapping-api-v1",
+    "fabric-api-base"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "mixinextras",
+        "com_github_llamalad7_mixinextras"
+      ],
+      "version": "0.5.5",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinextras-fabric-0.5.5.jar",
+      "id": "mixinextras",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-key-mapping-api-v1"
+      ],
+      "version": "2.0.8+3434d6d902",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-key-mapping-api-v1-2.0.8+3434d6d902.jar",
+      "id": "fabric-key-mapping-api-v1",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "cloth-config2",
+        "cloth-config"
+      ],
+      "version": "26.3.158",
+      "deps": [
+        "minecraft",
+        "fabricloader"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "cloth-basic-math"
+          ],
+          "version": "0.6.1",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/cloth-config-fabric-26.3.158.jar/META-INF/jars/basic-math-0.6.1.jar",
+          "id": "cloth-basic-math",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/cloth-config-fabric-26.3.158.jar",
+      "id": "cloth-config",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-api-base"
+      ],
+      "version": "2.0.6+fcdff87f02",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-api-base-2.0.6+fcdff87f02.jar",
+      "id": "fabric-api-base",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-lifecycle-events-v1"
+      ],
+      "version": "4.1.9+ffef5f6702",
+      "deps": [
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-lifecycle-events-v1-4.1.9+ffef5f6702.jar",
+      "id": "fabric-lifecycle-events-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-resource-loader-v1"
+      ],
+      "version": "3.0.4+fcdff87f02",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-resource-loader-v1-3.0.4+fcdff87f02.jar",
+      "id": "fabric-resource-loader-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "freecam",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

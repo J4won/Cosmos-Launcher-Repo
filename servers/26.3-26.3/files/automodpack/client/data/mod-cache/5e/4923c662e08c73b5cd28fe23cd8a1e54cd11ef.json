@@ -1,0 +1,35 @@
+{
+  "isMod": true,
+  "IDs": [
+    "cicada"
+  ],
+  "hash": "5e4923c662e08c73b5cd28fe23cd8a1e54cd11ef",
+  "version": "0.15.2+26.3",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "org_yaml_snakeyaml"
+      ],
+      "version": "2.2",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/snakeyaml-2.2.jar",
+      "id": "org_yaml_snakeyaml",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "cicada",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

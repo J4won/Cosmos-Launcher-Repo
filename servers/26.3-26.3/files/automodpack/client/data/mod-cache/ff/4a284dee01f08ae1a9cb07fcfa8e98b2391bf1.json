@@ -1,0 +1,71 @@
+{
+  "isMod": true,
+  "IDs": [
+    "fzzy_config"
+  ],
+  "hash": "ff4a284dee01f08ae1a9cb07fcfa8e98b2391bf1",
+  "version": "0.7.7+fix2+26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "fabric-language-kotlin"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "net_peanuuutz_tomlkt_tomlkt-jvm"
+      ],
+      "version": "0.3.7",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/tomlkt-jvm-0.3.7.jar",
+      "id": "net_peanuuutz_tomlkt_tomlkt-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "blue_endless_jankson"
+      ],
+      "version": "1.2.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/jankson-1.2.3.jar",
+      "id": "blue_endless_jankson",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-permissions-api-v0"
+      ],
+      "version": "0.7.0",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-permissions-api-0.7.0.jar",
+      "id": "fabric-permissions-api-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "fzzy_config",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

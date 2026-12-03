@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "mru"
+  ],
+  "hash": "7e58e709188cc0648fe63bd5edf2372e2fc8c688",
+  "version": "1.0.43+26.3",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "mru",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

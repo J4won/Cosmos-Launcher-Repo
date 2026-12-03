@@ -1,0 +1,57 @@
+{
+  "isMod": true,
+  "IDs": [
+    "packed_packs"
+  ],
+  "hash": "58ea9fda3282c920796cc4d1f1dd8775fcabd9f5",
+  "version": "2.3.1+26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "fidgetz"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "fidgetz"
+      ],
+      "version": "0.7.3+26.3",
+      "deps": [
+        "minecraft",
+        "fabric-api",
+        "java",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fidgetz-fabric-0.7.3+26.3.jar",
+      "id": "fidgetz",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "packed_packs_api"
+      ],
+      "version": "2.3.1+26.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/packed_packs_api-fabric-2.3.1+26.3.jar",
+      "id": "packed_packs_api",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "packed_packs",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

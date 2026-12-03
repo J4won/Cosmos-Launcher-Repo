@@ -1,0 +1,21 @@
+{
+  "isMod": true,
+  "IDs": [
+    "leadphysics"
+  ],
+  "hash": "85e88db1d670a973bc9d6ed12dc228a40d32d7fe",
+  "version": "1.0.0",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "modmenu",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "leadphysics",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

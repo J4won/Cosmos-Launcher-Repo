@@ -1,0 +1,81 @@
+{
+  "isMod": true,
+  "IDs": [
+    "player_animation_library"
+  ],
+  "hash": "e878fad023249fb2e039ddc6ce67821e1ba22960",
+  "version": "1.2.8+mc.26.3",
+  "deps": [
+    "minecraft",
+    "fabric-resource-loader-v1",
+    "fabric-command-api-v2",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "org_redlance_common-utils_services"
+      ],
+      "version": "1.3.10",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/services-1.3.10.jar",
+      "id": "org_redlance_common-utils_services",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_redlance_mochafloats_runtime"
+      ],
+      "version": "6.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/runtime-6.1.0.jar",
+      "id": "org_redlance_mochafloats_runtime",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_redlance_mochafloats_parser"
+      ],
+      "version": "6.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/parser-6.1.0.jar",
+      "id": "org_redlance_mochafloats_parser",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_redlance_mochafloats_lexer"
+      ],
+      "version": "6.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/lexer-6.1.0.jar",
+      "id": "org_redlance_mochafloats_lexer",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "player_animation_library",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

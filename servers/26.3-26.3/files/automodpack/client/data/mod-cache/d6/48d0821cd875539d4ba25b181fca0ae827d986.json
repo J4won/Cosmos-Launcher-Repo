@@ -1,0 +1,21 @@
+{
+  "isMod": true,
+  "IDs": [
+    "tlib"
+  ],
+  "hash": "d648d0821cd875539d4ba25b181fca0ae827d986",
+  "version": "1.5.0-26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "architectury"
+  ],
+  "nestedMods": [],
+  "id": "tlib",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

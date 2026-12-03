@@ -1,0 +1,649 @@
+{
+  "schema": 15,
+  "preset": 0,
+  "reactions": {
+    "enabled": true,
+    "explosions": true,
+    "crystals": true,
+    "dragon": true,
+    "first": true,
+    "third": true,
+    "explosionStrength": 0.55,
+    "crystalStrength": 0.65,
+    "dragonStrength": 0.65,
+    "duration": 0.55
+  },
+  "smoothMount": true,
+  "horseAcceleration": true,
+  "horseBraking": true,
+  "horseStart": 0.75,
+  "horseBrake": 0.9,
+  "mountTransition": 0.55,
+  "dungeonVisibility": true,
+  "fadeLeaves": true,
+  "fadeRoofs": true,
+  "coverOpacity": 0.0,
+  "coverRadius": 4.5,
+  "coverRange": 6.0,
+  "coverInspectOpacity": 0.3,
+  "travel": {
+    "enabled": true,
+    "shake": true,
+    "limit": 1.0,
+    "smooth": 0.35,
+    "rules": {
+      "SWIM": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "AIR": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "SURFACE": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "SNOW": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "THAW": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "SOUL": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "TERRAIN": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "RUN": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "LAND": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "CLIMB": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      },
+      "CROUCH": {
+        "enabled": true,
+        "first": true,
+        "third": true,
+        "strength": 0.45
+      }
+    }
+  },
+  "headFollow": true,
+  "dungeonTrajectory": true,
+  "stableWeaponAim": true,
+  "hideFlightAim": true,
+  "hideCreativeFlightAim": false,
+  "headYawLimit": 60.0,
+  "headUpLimit": 35.0,
+  "headDownLimit": 45.0,
+  "headSmooth": 0.4,
+  "itemEffects": {
+    "enabled": true,
+    "reduceWhenAiming": true,
+    "fishingFocus": true,
+    "fishingTrackFloat": true,
+    "fishingKeepVisible": true,
+    "fishingStableAim": true,
+    "limit": 1.0,
+    "fishingSway": 0.35,
+    "returnSeconds": 0.35,
+    "flightFov": 6.0,
+    "flightDistance": 1.5,
+    "flightBank": 3.0,
+    "flightPitch": 1.0,
+    "flightShake": 1.0,
+    "actionResponse": 2.0,
+    "fishingDistance": 1.6,
+    "fishingSide": -0.8,
+    "fishingHeight": 0.12,
+    "fishingFirstStrength": 0.65,
+    "fishingTransition": 0.75,
+    "fishingBiteDistance": 0.65,
+    "fishingBiteLift": 0.2,
+    "fishingBiteShake": 1.4,
+    "rules": {
+      "FISHING": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.65
+      },
+      "BOW": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "CROSSBOW": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "TRIDENT": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "SNOWBALL": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "EGG": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "EXPERIENCE": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "PEARL": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "SPLASH": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "LINGERING": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "WIND": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "FIREWORK": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "EYE": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.65
+      },
+      "SHIELD": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "SPYGLASS": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "BRUSH": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "HORN": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.65
+      },
+      "FOOD": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.25,
+        "duration": 0.35
+      },
+      "DRINK": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.25,
+        "duration": 0.35
+      },
+      "MACE": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "SPEAR": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "BUCKET": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.25,
+        "duration": 0.35
+      },
+      "SHEARS": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.25,
+        "duration": 0.35
+      },
+      "TOOLS": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.25,
+        "duration": 0.35
+      },
+      "FLIGHT": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "BOOST": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      },
+      "LANDING": {
+        "enabled": true,
+        "firstPerson": true,
+        "thirdPerson": true,
+        "strength": 0.45,
+        "duration": 0.35
+      }
+    }
+  },
+  "autoShoulder": false,
+  "buildStability": true,
+  "recenterCamera": false,
+  "followMargin": false,
+  "shoulderDelay": 0.65,
+  "stabilityStrength": 0.9,
+  "recenterDelay": 1.5,
+  "recenterSpeed": 65.0,
+  "followRadius": 0.22,
+  "sceneRecognition": false,
+  "sunsetOnly": true,
+  "afkVariety": true,
+  "orbit360": true,
+  "cursorAim": true,
+  "distanceAutoReturn": false,
+  "thirdDistance": 4.0,
+  "crosshair": {
+    "enabled": true,
+    "animate": true,
+    "closeOnBlock": true,
+    "closeOnEntity": true,
+    "style": 1,
+    "visibility": 0,
+    "opening": 3.0,
+    "closedGap": 1.0,
+    "speed": 0.16,
+    "scale": 1.0,
+    "lengthX": 3.0,
+    "lengthY": 3.0,
+    "thickness": 1.0,
+    "dotSize": 1.0,
+    "opacity": 1.0,
+    "radius": 3.0,
+    "dot": false,
+    "outline": false,
+    "invertNative": true,
+    "hideWithMap": true,
+    "hideWithScreen": true,
+    "showThird": true,
+    "offhand": true,
+    "itemsOverrideEntity": false,
+    "hideDebugAxes": false,
+    "centered": true,
+    "color": "FFFFFF",
+    "outlineColor": "15151B",
+    "outlineWidth": 1.0,
+    "outlineOpacity": 0.7,
+    "movementOpening": 0.0,
+    "attackOpening": 0.0,
+    "outer": false,
+    "outerLength": 2.0,
+    "outerGap": 8.0,
+    "outerThickness": 1.0,
+    "outerOpacity": 0.35,
+    "onBlock": true,
+    "onEntity": true,
+    "onInteractable": true,
+    "highlightInteractable": false,
+    "highlightTool": false,
+    "interactColor": "F4D58D",
+    "correctColor": "ACEDB0",
+    "incorrectColor": "EAA5A5",
+    "interactableBlocks": "",
+    "blockStyle": -1,
+    "entityStyle": -1,
+    "interactStyle": -1,
+    "rules": [
+      {
+        "policy": 1,
+        "style": -1,
+        "ids": ""
+      },
+      {
+        "policy": 1,
+        "style": -1,
+        "ids": ""
+      },
+      {
+        "policy": 1,
+        "style": -1,
+        "ids": ""
+      },
+      {
+        "policy": 1,
+        "style": -1,
+        "ids": ""
+      },
+      {
+        "policy": 1,
+        "style": -1,
+        "ids": ""
+      },
+      {
+        "policy": 1,
+        "style": -1,
+        "ids": ""
+      },
+      {
+        "policy": 1,
+        "style": -1,
+        "ids": ""
+      },
+      {
+        "policy": 1,
+        "style": -1,
+        "ids": ""
+      },
+      {
+        "policy": 1,
+        "style": -1,
+        "ids": ""
+      }
+    ]
+  },
+  "savedCrosshairs": [],
+  "savedCrosshairNames": [],
+  "crosshairName": "Minha mira",
+  "views": [
+    {
+      "name": "Primeira pessoa",
+      "kind": 0
+    },
+    {
+      "name": "Atrás do personagem",
+      "kind": 1
+    },
+    {
+      "name": "De frente",
+      "kind": 2
+    },
+    {
+      "name": "Ombro / preset atual",
+      "kind": 3
+    }
+  ],
+  "enabled": true,
+  "collision": true,
+  "rightShoulder": true,
+  "aimAssist": true,
+  "transitionSeconds": 0.4,
+  "rotationSmoothing": 0.0,
+  "aimDistance": 0.65,
+  "interactionCamera": false,
+  "thunderReaction": true,
+  "stormSway": true,
+  "waterEntry": false,
+  "livingCamera": false,
+  "deathCamera": true,
+  "afkCamera": false,
+  "afkSeconds": 45.0,
+  "environmentStrength": 0.6,
+  "deathIntroSeconds": 1.4,
+  "deathDistance": 8.0,
+  "respawnSeconds": 2.8,
+  "deathApproachSeconds": 0.95,
+  "deathPose": -1,
+  "deathTransition": 0,
+  "worldEntryCamera": true,
+  "worldEntryMultiplayer": false,
+  "automaticDeathSequence": true,
+  "worldEntrySeconds": 5.0,
+  "worldEntryHeight": 40.0,
+  "bowCamera": true,
+  "crossbowCamera": true,
+  "tridentCamera": true,
+  "throwableCamera": false,
+  "fishingCamera": false,
+  "crossbowDistance": 2.1,
+  "crossbowSide": 0.85,
+  "tridentDistance": 2.35,
+  "tridentSide": 0.95,
+  "bowDistance": 1.8,
+  "bowSide": 0.8,
+  "bowShake": 0.25,
+  "adaptiveCamera": false,
+  "landscapeReveal": false,
+  "landscapeFraming": false,
+  "revealFov": 6.0,
+  "landscapeSide": 1.1,
+  "runDistance": 1.2,
+  "adaptiveAimSide": 0.65,
+  "horseGallop": 0.5,
+  "horseShake": 0.65,
+  "motionElytra": true,
+  "motionMounted": true,
+  "teleportSmooth": true,
+  "elytraMotion": 0.8,
+  "mountedMotion": 0.65,
+  "teleportSeconds": 0.35,
+  "motionFirst": true,
+  "motionThird": true,
+  "freelookToggle": false,
+  "freelookThirdPerson": true,
+  "rollDegrees": 2.4,
+  "turnRoll": 0.8,
+  "pitchDegrees": 1.6,
+  "idleSway": 0.12,
+  "walkBob": 0.03,
+  "motionSmoothing": 0.28,
+  "freeSpeed": 6.0,
+  "freeBoost": 3.0,
+  "freeSmoothing": 0.2,
+  "freeRange": 96.0,
+  "freeCollision": true,
+  "exitOnDamage": true,
+  "zoomEnabled": true,
+  "zoomToggle": false,
+  "zoomFactor": 2.5,
+  "zoomSeconds": 0.18,
+  "presets": [
+    {
+      "name": "Ombro direito",
+      "aimMode": 0,
+      "distance": 4.0,
+      "side": 0.65,
+      "height": 0.0,
+      "pitch": 0.0,
+      "fovOffset": 0.0,
+      "fixedPitch": false,
+      "sideView": false
+    },
+    {
+      "name": "RPG Aventura",
+      "aimMode": 0,
+      "distance": 4.6,
+      "side": 0.45,
+      "height": 0.18,
+      "pitch": 0.0,
+      "fovOffset": 0.0,
+      "fixedPitch": false,
+      "sideView": false
+    },
+    {
+      "name": "Exploração",
+      "aimMode": 0,
+      "distance": 5.5,
+      "side": 0.0,
+      "height": 0.45,
+      "pitch": 0.0,
+      "fovOffset": 3.0,
+      "fixedPitch": false,
+      "sideView": false
+    },
+    {
+      "name": "Clássico central",
+      "aimMode": 0,
+      "distance": 4.0,
+      "side": 0.0,
+      "height": 0.0,
+      "pitch": 0.0,
+      "fovOffset": 0.0,
+      "fixedPitch": false,
+      "sideView": false
+    },
+    {
+      "name": "Ombro próximo",
+      "aimMode": 0,
+      "distance": 2.4,
+      "side": 0.6,
+      "height": 0.05,
+      "pitch": 0.0,
+      "fovOffset": -3.0,
+      "fixedPitch": false,
+      "sideView": false
+    },
+    {
+      "name": "Vista alta",
+      "aimMode": 0,
+      "distance": 7.0,
+      "side": 0.0,
+      "height": 0.0,
+      "pitch": 40.0,
+      "fovOffset": 0.0,
+      "fixedPitch": true,
+      "sideView": false
+    },
+    {
+      "name": "Dungeon",
+      "aimMode": 0,
+      "distance": 16.0,
+      "side": 0.0,
+      "height": 0.0,
+      "pitch": 58.0,
+      "fovOffset": 0.0,
+      "fixedPitch": true,
+      "sideView": false
+    },
+    {
+      "name": "Panorâmica",
+      "aimMode": 0,
+      "distance": 4.3,
+      "side": 1.35,
+      "height": 0.12,
+      "pitch": 0.0,
+      "fovOffset": -8.0,
+      "fixedPitch": false,
+      "sideView": false
+    },
+    {
+      "name": "Jornada",
+      "aimMode": 0,
+      "distance": 3.2,
+      "side": 0.75,
+      "height": 0.12,
+      "pitch": 0.0,
+      "fovOffset": -3.0,
+      "fixedPitch": false,
+      "sideView": false
+    },
+    {
+      "name": "Lateral 2D",
+      "aimMode": 0,
+      "distance": 10.0,
+      "side": 0.0,
+      "height": 0.2,
+      "pitch": 6.0,
+      "fovOffset": -12.0,
+      "fixedPitch": true,
+      "sideView": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+    buckets: true,
+    foods: true,
+    potions: true,
+    TotemOfUndying: true,
+    shears: true,
+    tools: true,
+    outlineOnItems: "on",
+    TridentModel: "NormalTrident",
+    compatibility: {
+        faPlayerCompatibility: "off"
+    }
+}

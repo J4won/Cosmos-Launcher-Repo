@@ -1,0 +1,18 @@
+{
+  "isMod": true,
+  "IDs": [
+    "continuity"
+  ],
+  "hash": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb",
+  "version": "3.0.1+26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api"
+  ],
+  "nestedMods": [],
+  "id": "continuity",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

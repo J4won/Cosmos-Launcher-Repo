@@ -1,0 +1,85 @@
+{
+  "isMod": true,
+  "IDs": [
+    "flashback"
+  ],
+  "hash": "4fd7d2d677332f58b00107b27615379eadc6cfcb",
+  "version": "0.43.6",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "mixinsquared"
+      ],
+      "version": "0.3.7-beta.1",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinsquared-fabric-0.3.7-beta.1.jar",
+      "id": "mixinsquared",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_apache_commons_commons-math3"
+      ],
+      "version": "3.6.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/commons-math3-3.6.1.jar",
+      "id": "org_apache_commons_commons-math3",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_moulberry_mixinconstraints"
+      ],
+      "version": "1.0.8",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinconstraints-1.0.8.jar",
+      "id": "com_moulberry_mixinconstraints",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "lattice"
+      ],
+      "version": "2.2.0",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/lattice-2.2.0.jar",
+      "id": "lattice",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "flashback",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,140 @@
+{
+  "isMod": true,
+  "IDs": [
+    "yet_another_config_lib_v3"
+  ],
+  "hash": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+  "version": "3.9.7+26.3-fabric",
+  "deps": [
+    "minecraft",
+    "fabric-resource-loader-v1",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "org_quiltmc_parsers_json"
+      ],
+      "version": "0.2.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/json-0.2.1.jar",
+      "id": "org_quiltmc_parsers_json",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_imageio_imageio-core"
+      ],
+      "version": "3.12.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/imageio-core-3.12.0.jar",
+      "id": "com_twelvemonkeys_imageio_imageio-core",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_imageio_imageio-webp"
+      ],
+      "version": "3.12.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/imageio-webp-3.12.0.jar",
+      "id": "com_twelvemonkeys_imageio_imageio-webp",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_common_common-image"
+      ],
+      "version": "3.12.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/common-image-3.12.0.jar",
+      "id": "com_twelvemonkeys_common_common-image",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_quiltmc_parsers_gson"
+      ],
+      "version": "0.2.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/gson-0.2.1.jar",
+      "id": "org_quiltmc_parsers_gson",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_common_common-lang"
+      ],
+      "version": "3.12.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/common-lang-3.12.0.jar",
+      "id": "com_twelvemonkeys_common_common-lang",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_common_common-io"
+      ],
+      "version": "3.12.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/common-io-3.12.0.jar",
+      "id": "com_twelvemonkeys_common_common-io",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "com_twelvemonkeys_imageio_imageio-metadata"
+      ],
+      "version": "3.12.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/imageio-metadata-3.12.0.jar",
+      "id": "com_twelvemonkeys_imageio_imageio-metadata",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "yet_another_config_lib_v3",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

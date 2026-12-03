@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "mossylib"
+  ],
+  "hash": "48facdb59d1a9b924c88123885671bc7d64388ba",
+  "version": "1.6.0+26.3+fabric",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "mossylib",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

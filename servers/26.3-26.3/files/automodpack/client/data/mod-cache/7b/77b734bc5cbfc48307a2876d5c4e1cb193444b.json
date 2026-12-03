@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "particlerain"
+  ],
+  "hash": "7b77b734bc5cbfc48307a2876d5c4e1cb193444b",
+  "version": "4.0.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "particlerain",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

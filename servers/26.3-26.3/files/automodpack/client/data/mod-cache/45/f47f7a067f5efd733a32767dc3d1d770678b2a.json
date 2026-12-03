@@ -1,0 +1,55 @@
+{
+  "isMod": true,
+  "IDs": [
+    "entityculling"
+  ],
+  "hash": "45f47f7a067f5efd733a32767dc3d1d770678b2a",
+  "version": "1.11.3",
+  "deps": [
+    "minecraft",
+    "fabric-api"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "trender"
+      ],
+      "version": "1.0.17",
+      "deps": [
+        "minecraft",
+        "fabric-api"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/TRender-1.0.17-26.3-fabric-SNAPSHOT.jar",
+      "id": "trender",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "transition"
+      ],
+      "version": "1.0.26",
+      "deps": [
+        "minecraft",
+        "fabric-api"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/TRansition-1.0.26-26.3-fabric-SNAPSHOT.jar",
+      "id": "transition",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "entityculling",
+  "services": [],
+  "environment": "UNIVERSAL",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

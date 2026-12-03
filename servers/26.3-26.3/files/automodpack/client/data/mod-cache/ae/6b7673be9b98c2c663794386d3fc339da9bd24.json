@@ -1,0 +1,36 @@
+{
+  "isMod": true,
+  "IDs": [
+    "subtle_effects"
+  ],
+  "hash": "ae6b7673be9b98c2c663794386d3fc339da9bd24",
+  "version": "1.15.1-hotfix.1",
+  "deps": [
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "fzzy_config"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "com_moulberry_mixinconstraints"
+      ],
+      "version": "1.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinconstraints-1.1.0.jar",
+      "id": "com_moulberry_mixinconstraints",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "subtle_effects",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

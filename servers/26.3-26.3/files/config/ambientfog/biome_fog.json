@@ -1,0 +1,293 @@
+{
+  "version": 45,
+  "resourcePackPromptSeenFingerprint": "",
+  "firstWorldHintShown": false,
+  "sodiumFogOcclusionAutoDisabled": true,
+  "sodiumCloudDistanceAutoSet": true,
+  "masterEnabled": false,
+  "airHazeEnabled": true,
+  "airHazeIntensity": 1.0,
+  "airHazeSpawnRate": 1.0,
+  "airHazeSize": 1.0,
+  "airHazeStartDistance": 1.0,
+  "airHazeEndDistance": 1.0,
+  "hazeYOffset": 0.0,
+  "disableTwilightRing": false,
+  "removeSkyInVoid": false,
+  "twilightColor": 16488517,
+  "twilightFogColor": 16751360,
+  "twilightHazeColor": 16751360,
+  "twilightSkyColor": -9402664,
+  "twilightCloudColor": 12552318,
+  "nightSkyColor": 0,
+  "nightCloudColor": 526361,
+  "globalNightColors": false,
+  "violetSkyColor": 6892687,
+  "violetFogColor": 6892687,
+  "violetHazeColor": 6892687,
+  "fogTime": {
+    "start": 0,
+    "end": 24000
+  },
+  "nightFogTime": {
+    "start": 11700,
+    "end": 24000
+  },
+  "hazeTime": {
+    "start": 0,
+    "end": 24000
+  },
+  "nightHazeTime": {
+    "start": 11700,
+    "end": 23100
+  },
+  "skyTime": {
+    "start": 0,
+    "end": 24000
+  },
+  "twilightSunsetTime": {
+    "start": 11500,
+    "end": 13600
+  },
+  "twilightSunriseTime": {
+    "start": 22750,
+    "end": 1000
+  },
+  "twilightCloudSunsetTime": {
+    "start": 11500,
+    "end": 13600
+  },
+  "twilightCloudSunriseTime": {
+    "start": 22750,
+    "end": 1000
+  },
+  "violetSunsetTime": {
+    "start": 11000,
+    "end": 15500
+  },
+  "violetSunriseTime": {
+    "start": 22000,
+    "end": 24000
+  },
+  "violetFogSunsetTime": {
+    "start": 11000,
+    "end": 15500
+  },
+  "violetFogSunriseTime": {
+    "start": 22000,
+    "end": 24000
+  },
+  "violetHazeSunsetTime": {
+    "start": 11000,
+    "end": 15500
+  },
+  "violetHazeSunriseTime": {
+    "start": 22000,
+    "end": 24000
+  },
+  "sunTextureScale": 1.0,
+  "moonTextureScale": 1.0,
+  "sunTextureRotation": 0.0,
+  "moonTextureRotation": 0.0,
+  "sunTextureEnabled": true,
+  "fogDensity": 1.0,
+  "transitionColorTau": 2.0,
+  "transitionDistanceTau": 2.0,
+  "debugBiomeOnly": false,
+  "sky": {
+    "enabled": true,
+    "renderNightSky": true,
+    "tintStrength": 0.45,
+    "nightDarkening": 1.0,
+    "fogBlendStrength": 180.0,
+    "fogBlendHorizon": 1.0,
+    "fogBlendHorizonRadius": 1.0,
+    "fogBlendHorizonGradient": 1.0,
+    "fogBlendHorizonShift": 0.0,
+    "skyRadius": 1.0
+  },
+  "haze": {
+    "enabled": true,
+    "color": 15398143,
+    "nightColor": 3866805,
+    "strength": 2.0,
+    "bottomY": -64.0,
+    "middleY": -5.0,
+    "topY": 9.0,
+    "radius": 30.0,
+    "nightStrength": 2.0,
+    "nightBottomY": -64.0,
+    "nightMiddleY": -5.0,
+    "nightTopY": 9.0,
+    "nightRadius": 30.0
+  },
+  "clouds": {
+    "enabled": false,
+    "renderNightClouds": true,
+    "vanillaShading": true,
+    "storeModeCloud": false,
+    "storeModeCloudHeight": 3.5,
+    "storeModeCloudLayerHeight": 0.0,
+    "storeModeCloudOpacity": 1.0,
+    "storeModeCloudSpeed": 1.0,
+    "storeModeCloudWidth": 1.0,
+    "storeModeCloudLength": 1.0,
+    "storeModeCloudFade": 0.0,
+    "storeModeCloudTopFade": 0.0,
+    "secondStoreModeCloud": false,
+    "secondStoreModeCloudHeight": 3.5,
+    "secondStoreModeCloudLayerHeight": 24.0,
+    "secondStoreModeCloudOpacity": 1.0,
+    "secondStoreModeCloudSpeed": 1.0,
+    "secondStoreModeCloudWidth": 1.0,
+    "secondStoreModeCloudLength": 1.0,
+    "secondStoreModeCloudFade": 0.0,
+    "secondStoreModeCloudTopFade": 0.0,
+    "renderDistanceScale": 1.0,
+    "tintStrength": 1.0,
+    "fogColorMixStrength": 0.0,
+    "nightDarkening": 0.95,
+    "horizonFogBlend": 420.0,
+    "autoHorizonFogBlend": false
+  },
+  "stars": {
+    "enabled": false,
+    "amount": 100.0,
+    "brightness": 1.0,
+    "twinkle": 0.35,
+    "size": 1.0,
+    "sizeSpread": 0.5,
+    "colored": false,
+    "dayStars": false,
+    "dayAmount": 100.0,
+    "dayBrightness": 1.0,
+    "dayTwinkle": 0.35,
+    "daySize": 1.0,
+    "daySizeSpread": 0.5
+  },
+  "comets": {
+    "enabled": true,
+    "maxConcurrent": 7,
+    "spawnRate": 1.0,
+    "speed": 1.0,
+    "size": 0.45,
+    "tailLength": 1.0,
+    "brightness": 1.0,
+    "flightAngle": 45.0,
+    "colorPreset": 0
+  },
+  "weather": {
+    "rainFogColor": 16777215,
+    "rainSkyColor": 16777215,
+    "rainCloudColor": 16777215,
+    "rainHazeColor": 16777215,
+    "thunderFogColor": 16777215,
+    "thunderSkyColor": 16777215,
+    "thunderCloudColor": 16777215,
+    "thunderHazeColor": 16777215,
+    "fogNightColorDarkening": 0.0,
+    "hazeNightColorDarkening": 0.0,
+    "cloudNightColorDarkening": 0.0,
+    "rain": {
+      "fog": 0.15,
+      "sky": 0.15,
+      "clouds": 0.18,
+      "haze": 0.15,
+      "fogStart": 1.0,
+      "fogEnd": 1.0
+    },
+    "thunder": {
+      "fog": 0.18,
+      "sky": 0.18,
+      "clouds": 0.2,
+      "haze": 0.18,
+      "fogStart": 1.0,
+      "fogEnd": 1.0
+    }
+  },
+  "sandstormWeather": {
+    "tumbleweedEnabled": true,
+    "particlesEnabled": true,
+    "clear": {
+      "speedMult": 1.0,
+      "tumbleweedSpeedMult": 1.0,
+      "tumbleweedSpawnMult": 1.0,
+      "countMult": 1.0,
+      "sizeMult": 1.0,
+      "heightMult": 4.0,
+      "heightSpreadMult": 4.0,
+      "distanceMult": 1.0,
+      "alphaMult": 1.0,
+      "lifetimeMult": 1.0
+    },
+    "rain": {
+      "speedMult": 1.0,
+      "tumbleweedSpeedMult": 1.0,
+      "tumbleweedSpawnMult": 1.0,
+      "countMult": 1.0,
+      "sizeMult": 1.0,
+      "heightMult": 4.0,
+      "heightSpreadMult": 4.0,
+      "distanceMult": 1.0,
+      "alphaMult": 1.0,
+      "lifetimeMult": 1.0
+    },
+    "thunder": {
+      "speedMult": 1.0,
+      "tumbleweedSpeedMult": 1.0,
+      "tumbleweedSpawnMult": 1.0,
+      "countMult": 1.0,
+      "sizeMult": 1.0,
+      "heightMult": 4.0,
+      "heightSpreadMult": 4.0,
+      "distanceMult": 1.0,
+      "alphaMult": 1.0,
+      "lifetimeMult": 1.0
+    }
+  },
+  "savedColors": [],
+  "completedBiomes": [],
+  "selectedBiomes": [],
+  "biomes": {
+    "minecraft:plains": {
+      "enabled": true,
+      "fogColor": 9881850,
+      "skyColor": 9881850,
+      "cloudColor": 16777215,
+      "nightFogColor": 3820902,
+      "nightSkyColor": 0,
+      "nightCloudColor": 526361,
+      "intensity": 1.0,
+      "fogDensity": 1.0,
+      "startDistance": 2.0,
+      "endDistance": 150.0,
+      "nightStartDistance": 2.0,
+      "nightEndDistance": 120.0,
+      "nightFogDensity": 1.0,
+      "haze": {
+        "enabled": true,
+        "color": 15398143,
+        "nightColor": 3866805,
+        "strength": 2.0,
+        "bottomY": -64.0,
+        "middleY": -5.0,
+        "topY": 9.0,
+        "radius": 30.0,
+        "nightStrength": 2.0,
+        "nightBottomY": -64.0,
+        "nightMiddleY": -5.0,
+        "nightTopY": 9.0,
+        "nightRadius": 30.0
+      },
+      "airHaze": {
+        "enabled": true,
+        "intensity": 1.0,
+        "spawnRate": 1.0,
+        "size": 1.0,
+        "startDistance": 1.0,
+        "endDistance": 1.0,
+        "color": 16777215
+      }
+    }
+  }
+}

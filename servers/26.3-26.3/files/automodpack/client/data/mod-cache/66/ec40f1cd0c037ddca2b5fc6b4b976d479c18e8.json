@@ -1,0 +1,128 @@
+{
+  "isMod": true,
+  "IDs": [
+    "modmenu"
+  ],
+  "hash": "66ec40f1cd0c037ddca2b5fc6b4b976d479c18e8",
+  "version": "21.0.0",
+  "deps": [
+    "fabric-lifecycle-events-v1",
+    "minecraft",
+    "fabric-resource-loader-v1",
+    "fabricloader",
+    "fabric-key-mapping-api-v1",
+    "fabric-screen-api-v1"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-api-base"
+      ],
+      "version": "2.0.6+fcdff87f5d",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-api-base-2.0.6+fcdff87f5d.jar",
+      "id": "fabric-api-base",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "placeholder-api"
+      ],
+      "version": "3.2.0+26.3",
+      "deps": [
+        "minecraft",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/placeholder-api-3.2.0+26.3.jar",
+      "id": "placeholder-api",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-resource-loader-v1"
+      ],
+      "version": "3.0.4+fcdff87f5d",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-resource-loader-v1-3.0.4+fcdff87f5d.jar",
+      "id": "fabric-resource-loader-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-screen-api-v1"
+      ],
+      "version": "5.2.4+48607d035d",
+      "deps": [
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-screen-api-v1-5.2.4+48607d035d.jar",
+      "id": "fabric-screen-api-v1",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-key-mapping-api-v1"
+      ],
+      "version": "2.0.8+3434d6d95d",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-key-mapping-api-v1-2.0.8+3434d6d95d.jar",
+      "id": "fabric-key-mapping-api-v1",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-lifecycle-events-v1"
+      ],
+      "version": "4.1.9+ffef5f675d",
+      "deps": [
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-lifecycle-events-v1-4.1.9+ffef5f675d.jar",
+      "id": "fabric-lifecycle-events-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "modmenu",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

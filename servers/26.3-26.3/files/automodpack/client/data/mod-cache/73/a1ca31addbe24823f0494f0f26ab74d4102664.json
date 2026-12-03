@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "emf_compat_core"
+  ],
+  "hash": "73a1ca31addbe24823f0494f0f26ab74d4102664",
+  "version": "2.3.2",
+  "deps": [
+    "minecraft",
+    "entity_model_features",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "emf_compat_core",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

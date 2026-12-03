@@ -1,0 +1,35 @@
+{
+  "isMod": true,
+  "IDs": [
+    "cloth-config2",
+    "cloth-config"
+  ],
+  "hash": "9a5cce069380a2047250831dcb19f4ef1b15872d",
+  "version": "26.3.159",
+  "deps": [
+    "minecraft",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "cloth-basic-math"
+      ],
+      "version": "0.6.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/basic-math-0.6.1.jar",
+      "id": "cloth-basic-math",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "cloth-config",
+  "services": [],
+  "environment": "UNIVERSAL",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

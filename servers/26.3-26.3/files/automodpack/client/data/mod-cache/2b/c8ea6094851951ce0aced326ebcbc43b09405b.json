@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "elytratrails"
+  ],
+  "hash": "2bc8ea6094851951ce0aced326ebcbc43b09405b",
+  "version": "1.6.9-26.3",
+  "deps": [
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "elytratrails",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

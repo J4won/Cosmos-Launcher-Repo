@@ -1,0 +1,22 @@
+{
+  "isMod": true,
+  "IDs": [
+    "emf_compat_not_enough_animations"
+  ],
+  "hash": "7f44bfa0a1496efdef49ee4e9f28cf625bec8121",
+  "version": "1.2.1",
+  "deps": [
+    "minecraft",
+    "entity_model_features",
+    "fabric-api",
+    "emf_compat_core",
+    "fabricloader",
+    "notenoughanimations"
+  ],
+  "nestedMods": [],
+  "id": "emf_compat_not_enough_animations",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

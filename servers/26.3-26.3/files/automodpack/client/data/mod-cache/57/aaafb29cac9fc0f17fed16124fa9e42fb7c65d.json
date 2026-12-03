@@ -1,0 +1,53 @@
+{
+  "isMod": true,
+  "IDs": [
+    "respackopts"
+  ],
+  "hash": "57aaafb29cac9fc0f17fed16124fa9e42fb7c65d",
+  "version": "26.3.0",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "libjf-base",
+    "fabricloader",
+    "libjf-config-core-v2",
+    "libjf-data-manipulation-v0"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "dev_jfronny_muscript_muscript-all"
+      ],
+      "version": "2.1.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/muscript-all-2.1.1.jar",
+      "id": "dev_jfronny_muscript_muscript-all",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "dev_jfronny_muscript_muscript-json"
+      ],
+      "version": "2.1.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/muscript-json-2.1.1.jar",
+      "id": "dev_jfronny_muscript_muscript-json",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "respackopts",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

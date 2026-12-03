@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "punchy"
+  ],
+  "hash": "6f8d04aa8225ce7921380547256cb080afd6d469",
+  "version": "3.1b",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "punchy",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

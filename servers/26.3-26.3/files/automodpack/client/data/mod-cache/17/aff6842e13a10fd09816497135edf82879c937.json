@@ -1,0 +1,57 @@
+{
+  "isMod": true,
+  "IDs": [
+    "almanac"
+  ],
+  "hash": "17aff6842e13a10fd09816497135edf82879c937",
+  "version": "1.26.10.1",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader",
+    "cloth-config"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "cloth-config2",
+        "cloth-config"
+      ],
+      "version": "26.3.159",
+      "deps": [
+        "minecraft",
+        "fabricloader"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "cloth-basic-math"
+          ],
+          "version": "0.6.1",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/cloth-config-fabric-26.3.159.jar/META-INF/jars/basic-math-0.6.1.jar",
+          "id": "cloth-basic-math",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/cloth-config-fabric-26.3.159.jar",
+      "id": "cloth-config",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "almanac",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,136 @@
+{
+  "configVersion": 2,
+  "keybinds": {
+    "pause": "p",
+    "copy": "ctrl+c",
+    "paste": "ctrl+v",
+    "undo": "ctrl+z",
+    "redo": "ctrl+y",
+    "mark_in": "i",
+    "mark_out": "o",
+    "clear_in": "ctrl+i",
+    "clear_out": "ctrl+o",
+    "zoom_in": "equal",
+    "zoom_out": "minus",
+    "add_camera": "none",
+    "timeline_zoom_scroll": "none",
+    "timeline_move_scroll": "none",
+    "roll_cw": "none",
+    "roll_ccw": "none"
+  },
+  "recordingControls": {
+    "controlsLocation": "RIGHT",
+    "automaticallyStart": false,
+    "automaticallyFinish": true,
+    "showRecordingToasts": true,
+    "quicksave": false
+  },
+  "recording": {
+    "markDimensionChanges": true,
+    "recordHotbar": false,
+    "localPlayerUpdatesPerSecond": 20,
+    "recordVoiceChat": false,
+    "recordBobbyIntoReplay": false
+  },
+  "exporting": {
+    "defaultExportFilename": "%date%T%time%",
+    "exportRenderDummyFrames": 0,
+    "useSystemFFmpeg": false
+  },
+  "keyframes": {
+    "defaultInterpolationType": "SMOOTH",
+    "useRealtimeInterpolation": true
+  },
+  "editorMovement": {
+    "flightDirection": "HORIZONTAL",
+    "flightMomentum": 1.0,
+    "flightLockX": false,
+    "flightLockY": false,
+    "flightLockZ": false,
+    "flightLockYaw": false,
+    "flightLockPitch": false
+  },
+  "marker": {
+    "markerOptions1": {
+      "color": "RED",
+      "customRGB": "#FF0000",
+      "savePosition": true,
+      "description": ""
+    },
+    "markerOptions2": {
+      "color": "RED",
+      "customRGB": "#FF0000",
+      "savePosition": true,
+      "description": ""
+    },
+    "markerOptions3": {
+      "color": "RED",
+      "customRGB": "#FF0000",
+      "savePosition": true,
+      "description": ""
+    },
+    "markerOptions4": {
+      "color": "RED",
+      "customRGB": "#FF0000",
+      "savePosition": true,
+      "description": ""
+    }
+  },
+  "overlay": {
+    "rtcOverlay": false
+  },
+  "advanced": {
+    "disableIncreasedFirstPersonUpdates": false,
+    "disableThirdPersonCancel": false,
+    "synchronizeTicking": false,
+    "ignoredCustomPayloads": ""
+  },
+  "internal": {
+    "recentReplays": [
+      "Y:\\profiles\\Fresh \u0026 Smooth 26.3 (test) (1)\\flashback\\replays\\2026-11-22T17_33_52.zip",
+      "Y:\\profiles\\Fresh \u0026 Smooth 26.3 (test) (1)\\flashback\\replays\\2026-11-20T17_59_26.zip",
+      "Y:\\profiles\\Fresh \u0026 Smooth 26.2 (2)\\flashback\\replays\\2026-11-07T15_28_42.zip",
+      "Y:\\profiles\\Fresh \u0026 Smooth 26.2 (2)\\flashback\\replays\\2026-11-04T12_59_59.zip"
+    ],
+    "openedWindows": [
+      "player_list"
+    ],
+    "nextUnsupportedModLoaderWarning": 0,
+    "filterUnnecessaryPackets": true,
+    "signedRenderFilter": false,
+    "viewedTipsOfTheDay": 15,
+    "showTipOfTheDay": true,
+    "nextTipOfTheDay": 1795451645764,
+    "replaySorting": "CREATED_DATE",
+    "sortDescending": true,
+    "defaultOverrideFov": 70.0,
+    "enableOverrideFovByDefault": false,
+    "nfdUsePortal": true
+  },
+  "internalExport": {
+    "resolution": [
+      2560,
+      1440
+    ],
+    "framerate": [
+      60.0
+    ],
+    "projection": "PERSPECTIVE",
+    "orthographicZoom": [
+      1.0
+    ],
+    "resetRng": false,
+    "ssaa": false,
+    "noGui": false,
+    "depthMap": false,
+    "container": "MP4",
+    "videoCodec": "H265",
+    "useMaximumBitrate": false,
+    "recordAudio": true,
+    "transparentBackground": false,
+    "audioCodec": "AAC",
+    "stereoAudio": false,
+    "defaultExportPath": "D:\\desktop\\McMatics\\official trailer\\cinematics"
+  },
+  "forceDefaultExportSettings": {}
+}

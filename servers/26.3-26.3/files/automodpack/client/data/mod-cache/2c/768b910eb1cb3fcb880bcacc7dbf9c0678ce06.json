@@ -1,0 +1,39 @@
+{
+  "isMod": true,
+  "IDs": [
+    "moreculling"
+  ],
+  "hash": "2c768b910eb1cb3fcb880bcacc7dbf9c0678ce06",
+  "version": "1.9.1",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader",
+    "cloth-config"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "conditional-mixin",
+        "conditional_mixin"
+      ],
+      "version": "0.6.3",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/conditional-mixin-fabric-0.6.3.jar",
+      "id": "conditional-mixin",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "moreculling",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

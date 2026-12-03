@@ -1,0 +1,18 @@
+{
+  "isMod": true,
+  "IDs": [
+    "eg_particle_interactions"
+  ],
+  "hash": "360c432a7f0c295f10a4e0530b6900bb85558aee",
+  "version": "0.10.5+26.3-fabric",
+  "deps": [
+    "minecraft",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "eg_particle_interactions",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

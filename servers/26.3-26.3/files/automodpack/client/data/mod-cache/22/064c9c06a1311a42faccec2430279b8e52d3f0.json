@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "touch_n_motion"
+  ],
+  "hash": "22064c9c06a1311a42faccec2430279b8e52d3f0",
+  "version": "1.0.4",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "touch_n_motion",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

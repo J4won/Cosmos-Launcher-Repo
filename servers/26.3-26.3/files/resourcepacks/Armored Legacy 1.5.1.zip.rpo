@@ -1,0 +1,5 @@
+{
+    defaultCopperHelmet: "noGoggles",
+    defaultDiamondHelmet: "noVisor",
+    defaultNetheriteHelmet: "noVisor"
+}

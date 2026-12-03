@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "explosiveenhancement"
+  ],
+  "hash": "18214af634d37a211c5dd1c2d2136ee9cd2a7df7",
+  "version": "1.4.2-26.2",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "explosiveenhancement",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

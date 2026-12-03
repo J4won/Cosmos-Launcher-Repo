@@ -1,0 +1,33 @@
+{
+  "isMod": true,
+  "IDs": [
+    "essential-container"
+  ],
+  "hash": "237dfb76c44d98a2adc163e2fce3c48b491da31f",
+  "version": "1.0.0",
+  "deps": [
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "essential-loader"
+      ],
+      "version": "1.3.3",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "essential-loader.jar",
+      "id": "essential-loader",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "essential-container",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

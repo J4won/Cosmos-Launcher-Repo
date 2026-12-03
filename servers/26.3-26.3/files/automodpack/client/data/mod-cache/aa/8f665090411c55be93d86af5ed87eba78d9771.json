@@ -1,0 +1,36 @@
+{
+  "isMod": true,
+  "IDs": [
+    "shatterlib"
+  ],
+  "hash": "aa8f665090411c55be93d86af5ed87eba78d9771",
+  "version": "0.7.0-beta.5+26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "de_marhali_json5-java"
+      ],
+      "version": "3.0.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/json5-java-3.0.0.jar",
+      "id": "de_marhali_json5-java",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "shatterlib",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

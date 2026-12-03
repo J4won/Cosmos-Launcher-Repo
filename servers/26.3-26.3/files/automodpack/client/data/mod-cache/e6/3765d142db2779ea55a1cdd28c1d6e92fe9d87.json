@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "bettersmoke"
+  ],
+  "hash": "e63765d142db2779ea55a1cdd28c1d6e92fe9d87",
+  "version": "0.1.2+26.3",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "bettersmoke",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

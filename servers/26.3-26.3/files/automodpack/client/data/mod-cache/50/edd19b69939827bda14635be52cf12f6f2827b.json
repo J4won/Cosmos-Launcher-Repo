@@ -1,0 +1,57 @@
+{
+  "isMod": true,
+  "IDs": [
+    "takeaseat"
+  ],
+  "hash": "50edd19b69939827bda14635be52cf12f6f2827b",
+  "version": "1.0.4",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "player_animation_library",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "cloth-config2",
+        "cloth-config"
+      ],
+      "version": "26.3.159",
+      "deps": [
+        "minecraft",
+        "fabricloader"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "cloth-basic-math"
+          ],
+          "version": "0.6.1",
+          "deps": [],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/cloth-config-fabric-26.3.159.jar/META-INF/jars/basic-math-0.6.1.jar",
+          "id": "cloth-basic-math",
+          "services": [],
+          "environment": "UNIVERSAL",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/cloth-config-fabric-26.3.159.jar",
+      "id": "cloth-config",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "takeaseat",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

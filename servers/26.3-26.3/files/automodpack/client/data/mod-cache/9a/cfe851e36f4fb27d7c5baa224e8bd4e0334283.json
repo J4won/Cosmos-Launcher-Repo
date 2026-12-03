@@ -1,0 +1,185 @@
+{
+  "isMod": true,
+  "IDs": [
+    "sodium",
+    "indium"
+  ],
+  "hash": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283",
+  "version": "0.9.2+mc26.3",
+  "deps": [
+    "minecraft",
+    "fabric-resource-loader-v0",
+    "fabricloader",
+    "fabric-rendering-fluids-v1",
+    "fabric-block-getter-api-v2"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-resource-loader-v0"
+      ],
+      "version": "3.3.26+4fc5413f02",
+      "deps": [
+        "fabric-resource-loader-v1",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-resource-loader-v0-3.3.26+4fc5413f02.jar",
+      "id": "fabric-resource-loader-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-renderer-api-v1"
+      ],
+      "version": "17.0.14+2ce735b802",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "fabric-api-base",
+        "fabric-rendering-v1",
+        "fabric-transitive-access-wideners-v1"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-renderer-api-v1-17.0.14+2ce735b802.jar",
+      "id": "fabric-renderer-api-v1",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-transitive-access-wideners-v1"
+      ],
+      "version": "8.1.16+52268a0e02",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-transitive-access-wideners-v1-8.1.16+52268a0e02.jar",
+      "id": "fabric-transitive-access-wideners-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-block-getter-api-v2"
+      ],
+      "version": "2.0.9+3434d6d902",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-block-getter-api-v2-2.0.9+3434d6d902.jar",
+      "id": "fabric-block-getter-api-v2",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-lifecycle-events-v1"
+      ],
+      "version": "4.1.9+ffef5f6702",
+      "deps": [
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-lifecycle-events-v1-4.1.9+ffef5f6702.jar",
+      "id": "fabric-lifecycle-events-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-rendering-v1"
+      ],
+      "version": "27.0.14+901a437c02",
+      "deps": [
+        "fabric-lifecycle-events-v1",
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-rendering-v1-27.0.14+901a437c02.jar",
+      "id": "fabric-rendering-v1",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-resource-loader-v1"
+      ],
+      "version": "3.0.4+fcdff87f02",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-resource-loader-v1-3.0.4+fcdff87f02.jar",
+      "id": "fabric-resource-loader-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-api-base"
+      ],
+      "version": "2.0.6+fcdff87f02",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-api-base-2.0.6+fcdff87f02.jar",
+      "id": "fabric-api-base",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-rendering-fluids-v1"
+      ],
+      "version": "6.0.6+3434d6d902",
+      "deps": [
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-rendering-fluids-v1-6.0.6+3434d6d902.jar",
+      "id": "fabric-rendering-fluids-v1",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "sodium",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

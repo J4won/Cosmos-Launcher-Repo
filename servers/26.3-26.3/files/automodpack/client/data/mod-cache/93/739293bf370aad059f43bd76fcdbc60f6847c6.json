@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "swinginglanterns"
+  ],
+  "hash": "93739293bf370aad059f43bd76fcdbc60f6847c6",
+  "version": "26.3-2.1.0",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "swinginglanterns",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

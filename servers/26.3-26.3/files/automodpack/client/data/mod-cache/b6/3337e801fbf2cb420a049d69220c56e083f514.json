@@ -1,0 +1,37 @@
+{
+  "isMod": true,
+  "IDs": [
+    "modernfix"
+  ],
+  "hash": "b63337e801fbf2cb420a049d69220c56e083f514",
+  "version": "5.27.20-build.2",
+  "deps": [
+    "minecraft",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "mixinextras",
+        "com_github_llamalad7_mixinextras"
+      ],
+      "version": "0.5.4",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinextras-fabric-0.5.4.jar",
+      "id": "mixinextras",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "modernfix",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

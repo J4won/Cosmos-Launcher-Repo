@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "ripple"
+  ],
+  "hash": "2448fd1e45b8b52f45a83a571a8ccd0f06ba8c37",
+  "version": "1.2.5",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "ripple",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

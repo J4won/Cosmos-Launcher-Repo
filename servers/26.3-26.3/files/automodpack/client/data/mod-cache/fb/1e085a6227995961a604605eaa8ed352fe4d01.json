@@ -1,0 +1,604 @@
+{
+  "isMod": true,
+  "IDs": [
+    "compose-multiplatform"
+  ],
+  "hash": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+  "version": "2.1.0+compose.1.13.0-alpha02.fabric",
+  "deps": [
+    "fabricloader",
+    "fabric-language-kotlin"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_lifecycle_lifecycle-common-jvm"
+      ],
+      "version": "2.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/lifecycle-common-jvm-2.11.0.jar",
+      "id": "androidx_lifecycle_lifecycle-common-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_compose_runtime_runtime-desktop"
+      ],
+      "version": "1.13.0-alpha03",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/runtime-desktop-1.13.0-alpha03.jar",
+      "id": "androidx_compose_runtime_runtime-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_compose_runtime_runtime-saveable-desktop"
+      ],
+      "version": "1.13.0-alpha03",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/runtime-saveable-desktop-1.13.0-alpha03.jar",
+      "id": "androidx_compose_runtime_runtime-saveable-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_material_material-ripple-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/material-ripple-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_material_material-ripple-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_graphics_graphics-shapes-desktop"
+      ],
+      "version": "1.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/graphics-shapes-desktop-1.1.0.jar",
+      "id": "androidx_graphics_graphics-shapes-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_animation_animation-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/animation-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_animation_animation-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_runtime_jbr-api"
+      ],
+      "version": "1.9.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/jbr-api-1.9.0.jar",
+      "id": "org_jetbrains_runtime_jbr-api",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_ui_ui-backhandler-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/ui-backhandler-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_ui_ui-backhandler-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_androidx_navigation_navigation-compose-desktop"
+      ],
+      "version": "2.10.0-rc01",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/navigation-compose-desktop-2.10.0-rc01.jar",
+      "id": "org_jetbrains_androidx_navigation_navigation-compose-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_navigation_navigation-runtime-desktop"
+      ],
+      "version": "2.10.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/navigation-runtime-desktop-2.10.0.jar",
+      "id": "androidx_navigation_navigation-runtime-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_compose_runtime_runtime-annotation-jvm"
+      ],
+      "version": "1.13.0-alpha03",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/runtime-annotation-jvm-1.13.0-alpha03.jar",
+      "id": "androidx_compose_runtime_runtime-annotation-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_ui_ui-text-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/ui-text-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_ui_ui-text-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_foundation_foundation-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/foundation-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_foundation_foundation-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_lifecycle_lifecycle-viewmodel-savedstate-desktop"
+      ],
+      "version": "2.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/lifecycle-viewmodel-savedstate-desktop-2.11.0.jar",
+      "id": "androidx_lifecycle_lifecycle-viewmodel-savedstate-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_savedstate_savedstate-compose-desktop"
+      ],
+      "version": "1.5.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/savedstate-compose-desktop-1.5.0.jar",
+      "id": "androidx_savedstate_savedstate-compose-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_material_material-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/material-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_material_material-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_ui_ui-geometry-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/ui-geometry-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_ui_ui-geometry-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_lifecycle_lifecycle-viewmodel-desktop"
+      ],
+      "version": "2.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/lifecycle-viewmodel-desktop-2.11.0.jar",
+      "id": "androidx_lifecycle_lifecycle-viewmodel-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_navigationevent_navigationevent-desktop"
+      ],
+      "version": "1.1.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/navigationevent-desktop-1.1.1.jar",
+      "id": "androidx_navigationevent_navigationevent-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_androidx_navigationevent_navigatione7609bcf9907a44"
+      ],
+      "version": "1.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/navigationevent-compose-desktop-1.1.0.jar",
+      "id": "org_jetbrains_androidx_navigationevent_navigatione7609bcf9907a44",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_navigation_navigation-common-desktop"
+      ],
+      "version": "2.10.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/navigation-common-desktop-2.10.0.jar",
+      "id": "androidx_navigation_navigation-common-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jspecify_jspecify"
+      ],
+      "version": "1.0.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/jspecify-1.0.0.jar",
+      "id": "org_jspecify_jspecify",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_compose_runtime_runtime-retain-desktop"
+      ],
+      "version": "1.13.0-alpha03",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/runtime-retain-desktop-1.13.0-alpha03.jar",
+      "id": "androidx_compose_runtime_runtime-retain-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_ui_ui-graphics-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/ui-graphics-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_ui_ui-graphics-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_lifecycle_lifecycle-runtime-desktop"
+      ],
+      "version": "2.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/lifecycle-runtime-desktop-2.11.0.jar",
+      "id": "androidx_lifecycle_lifecycle-runtime-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_lifecycle_lifecycle-viewmodel-compose-desktop"
+      ],
+      "version": "2.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/lifecycle-viewmodel-compose-desktop-2.11.0.jar",
+      "id": "androidx_lifecycle_lifecycle-viewmodel-compose-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_animation_animation-core-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/animation-core-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_animation_animation-core-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_ui_ui-util-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/ui-util-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_ui_ui-util-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_arch_core_core-common"
+      ],
+      "version": "2.2.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/core-common-2.2.0.jar",
+      "id": "androidx_arch_core_core-common",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_lifecycle_lifecycle-runtime-compose-desktop"
+      ],
+      "version": "2.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/lifecycle-runtime-compose-desktop-2.11.0.jar",
+      "id": "androidx_lifecycle_lifecycle-runtime-compose-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_androidx_navigation_navigation-runtime-desktop"
+      ],
+      "version": "2.10.0-rc01",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/navigation-runtime-desktop-2.10.0-rc01.jar",
+      "id": "org_jetbrains_androidx_navigation_navigation-runtime-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_ui_ui-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/ui-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_ui_ui-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_foundation_foundation-layout-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/foundation-layout-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_foundation_foundation-layout-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_annotation_annotation-jvm"
+      ],
+      "version": "1.9.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/annotation-jvm-1.9.1.jar",
+      "id": "androidx_annotation_annotation-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_collection_collection-jvm"
+      ],
+      "version": "1.6.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/collection-jvm-1.6.0.jar",
+      "id": "androidx_collection_collection-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_savedstate_savedstate-desktop"
+      ],
+      "version": "1.5.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/savedstate-desktop-1.5.0.jar",
+      "id": "androidx_savedstate_savedstate-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_compose_ui_ui-unit-desktop"
+      ],
+      "version": "1.13.0-alpha02",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/ui-unit-desktop-1.13.0-alpha02.jar",
+      "id": "org_jetbrains_compose_ui_ui-unit-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "androidx_navigationevent_navigationevent-compose-desktop"
+      ],
+      "version": "1.1.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/navigationevent-compose-desktop-1.1.1.jar",
+      "id": "androidx_navigationevent_navigationevent-compose-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_androidx_navigation_navigation-common-desktop"
+      ],
+      "version": "2.10.0-rc01",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/navigation-common-desktop-2.10.0-rc01.jar",
+      "id": "org_jetbrains_androidx_navigation_navigation-common-desktop",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "compose-multiplatform",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,58 @@
+{
+  "isMod": true,
+  "IDs": [
+    "do_a_barrel_roll"
+  ],
+  "hash": "c328a45b5b34fb1c7a7da35ae2099c8cbc8ae55c",
+  "version": "3.8.5",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "cicada",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "mixinsquared"
+      ],
+      "version": "0.3.3",
+      "deps": [
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/mixinsquared-fabric-0.3.3.jar",
+      "id": "mixinsquared",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "fabric-permissions-api-v0"
+      ],
+      "version": "0.7.0",
+      "deps": [
+        "minecraft",
+        "fabricloader",
+        "fabric-api-base"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/fabric-permissions-api-0.7.0.jar",
+      "id": "fabric-permissions-api-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "do_a_barrel_roll",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,19 @@
+{
+  "isMod": true,
+  "IDs": [
+    "searchables"
+  ],
+  "hash": "2712ba020dd0d373fb39c399c89497340e290117",
+  "version": "1.0.3",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "searchables",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

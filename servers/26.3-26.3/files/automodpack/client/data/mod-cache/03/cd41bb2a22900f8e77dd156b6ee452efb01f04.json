@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "glowing_trims"
+  ],
+  "hash": "03cd41bb2a22900f8e77dd156b6ee452efb01f04",
+  "version": "1.0.26.3.x",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "glowing_trims",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

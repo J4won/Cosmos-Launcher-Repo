@@ -1,0 +1,7 @@
+{
+  "radius": 1.0,
+  "strength": 2.85,
+  "enabled": true,
+  "block_breaking_enabled": true,
+  "crit_particles_enabled": true
+}

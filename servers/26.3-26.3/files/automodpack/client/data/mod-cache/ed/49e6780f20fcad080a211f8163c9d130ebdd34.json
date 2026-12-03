@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "nochatreports"
+  ],
+  "hash": "ed49e6780f20fcad080a211f8163c9d130ebdd34",
+  "version": "26.3-v2.21.0",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "nochatreports",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

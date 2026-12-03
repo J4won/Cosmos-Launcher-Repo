@@ -1,0 +1,213 @@
+{
+  "isMod": true,
+  "IDs": [
+    "fabric-language-kotlin"
+  ],
+  "hash": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+  "version": "1.14.2+kotlin.2.4.21",
+  "deps": [
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlin_kotlin-stdlib"
+      ],
+      "version": "2.4.21",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlin-stdlib-2.4.21.jar",
+      "id": "org_jetbrains_kotlin_kotlin-stdlib",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlin_kotlin-stdlib-jdk8"
+      ],
+      "version": "2.4.21",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlin-stdlib-jdk8-2.4.21.jar",
+      "id": "org_jetbrains_kotlin_kotlin-stdlib-jdk8",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm"
+      ],
+      "version": "1.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlinx-coroutines-core-jvm-1.11.0.jar",
+      "id": "org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlinx_kotlinx-io-core-jvm"
+      ],
+      "version": "0.9.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlinx-io-core-jvm-0.9.1.jar",
+      "id": "org_jetbrains_kotlinx_kotlinx-io-core-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm"
+      ],
+      "version": "1.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlinx-serialization-cbor-jvm-1.11.0.jar",
+      "id": "org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlinx_kotlinx-serialization-core-jvm"
+      ],
+      "version": "1.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlinx-serialization-core-jvm-1.11.0.jar",
+      "id": "org_jetbrains_kotlinx_kotlinx-serialization-core-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlinx_atomicfu-jvm"
+      ],
+      "version": "0.33.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/atomicfu-jvm-0.33.0.jar",
+      "id": "org_jetbrains_kotlinx_atomicfu-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlinx_kotlinx-coroutines-jdk8"
+      ],
+      "version": "1.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlinx-coroutines-jdk8-1.11.0.jar",
+      "id": "org_jetbrains_kotlinx_kotlinx-coroutines-jdk8",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlinx_kotlinx-serialization-json-jvm"
+      ],
+      "version": "1.11.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlinx-serialization-json-jvm-1.11.0.jar",
+      "id": "org_jetbrains_kotlinx_kotlinx-serialization-json-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlinx_kotlinx-datetime-jvm"
+      ],
+      "version": "0.8.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlinx-datetime-jvm-0.8.0.jar",
+      "id": "org_jetbrains_kotlinx_kotlinx-datetime-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlin_kotlin-stdlib-jdk7"
+      ],
+      "version": "2.4.21",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlin-stdlib-jdk7-2.4.21.jar",
+      "id": "org_jetbrains_kotlin_kotlin-stdlib-jdk7",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm"
+      ],
+      "version": "0.9.1",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlinx-io-bytestring-jvm-0.9.1.jar",
+      "id": "org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "org_jetbrains_kotlin_kotlin-reflect"
+      ],
+      "version": "2.4.21",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/kotlin-reflect-2.4.21.jar",
+      "id": "org_jetbrains_kotlin_kotlin-reflect",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "fabric-language-kotlin",
+  "services": [],
+  "environment": "UNIVERSAL",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

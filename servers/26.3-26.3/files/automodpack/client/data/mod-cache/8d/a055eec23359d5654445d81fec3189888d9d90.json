@@ -1,0 +1,410 @@
+{
+  "isMod": true,
+  "IDs": [
+    "libjf"
+  ],
+  "hash": "8da055eec23359d5654445d81fec3189888d9d90",
+  "version": "26.3.1",
+  "deps": [
+    "minecraft",
+    "fabric-lifecycle-events-v1",
+    "fabric-resource-loader-v1",
+    "fabric-command-api-v2",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf_data_v0",
+        "libjf-data-v0"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "fabric-resource-loader-v1",
+        "libjf-base",
+        "fabricloader"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "fabric-resource-loader-v1"
+          ],
+          "version": "3.0.4+fcdff87f02",
+          "deps": [
+            "fabricloader"
+          ],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/libjf-data-v0-26.3.1.jar/META-INF/jars/fabric-resource-loader-v1-3.0.4+fcdff87f02.jar",
+          "id": "fabric-resource-loader-v1",
+          "services": [],
+          "environment": "UNKNOWN",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/libjf-data-v0-26.3.1.jar",
+      "id": "libjf-data-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf_config_ui_tiny",
+        "libjf-config-ui-tiny"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "fabric-resource-loader-v1",
+        "libjf-base",
+        "fabricloader",
+        "libjf-config-core-v2"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "fabric-resource-loader-v1"
+          ],
+          "version": "3.0.4+fcdff87f02",
+          "deps": [
+            "fabricloader"
+          ],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/libjf-config-ui-tiny-26.3.1.jar/META-INF/jars/fabric-resource-loader-v1-3.0.4+fcdff87f02.jar",
+          "id": "fabric-resource-loader-v1",
+          "services": [],
+          "environment": "UNKNOWN",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/libjf-config-ui-tiny-26.3.1.jar",
+      "id": "libjf-config-ui-tiny",
+      "services": [],
+      "environment": "CLIENT",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf_translate_v1",
+        "libjf-translate-v1"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "libjf-base",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/libjf-translate-v1-26.3.1.jar",
+      "id": "libjf-translate-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf_base",
+        "libjf-base"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "fabric-lifecycle-events-v1",
+        "fabricloader"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "fabric-lifecycle-events-v1"
+          ],
+          "version": "4.1.9+ffef5f6702",
+          "deps": [
+            "fabricloader",
+            "fabric-api-base"
+          ],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/libjf-base-26.3.1.jar/META-INF/jars/fabric-lifecycle-events-v1-4.1.9+ffef5f6702.jar",
+          "id": "fabric-lifecycle-events-v1",
+          "services": [],
+          "environment": "UNKNOWN",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/libjf-base-26.3.1.jar",
+      "id": "libjf-base",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf_data_manipulation_v0",
+        "libjf-data-manipulation-v0"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "libjf-base",
+        "fabricloader",
+        "fabric-api-base",
+        "libjf-unsafe-v0"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/libjf-data-manipulation-v0-26.3.1.jar",
+      "id": "libjf-data-manipulation-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf-web-v0",
+        "libjf_web_v0",
+        "libjf_web_v1",
+        "libjf-web-v1"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "fabric-command-api-v2",
+        "libjf-base",
+        "fabricloader",
+        "libjf-mainhttp-v0",
+        "libjf-config-core-v2"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "fabric-command-api-v2"
+          ],
+          "version": "3.1.2+fcdff87f02",
+          "deps": [
+            "minecraft",
+            "fabricloader",
+            "fabric-api-base"
+          ],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/libjf-web-v1-26.3.1.jar/META-INF/jars/fabric-command-api-v2-3.1.2+fcdff87f02.jar",
+          "id": "fabric-command-api-v2",
+          "services": [],
+          "environment": "UNKNOWN",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/libjf-web-v1-26.3.1.jar",
+      "id": "libjf-web-v1",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf_config_core_v2",
+        "libjf_config_core_v1",
+        "libjf-config-core-v2",
+        "libjf-config-core-v1"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "libjf-base",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/libjf-config-core-v2-26.3.1.jar",
+      "id": "libjf-config-core-v2",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf_unsafe_v0",
+        "libjf-unsafe-v0"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "libjf-base",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/libjf-unsafe-v0-26.3.1.jar",
+      "id": "libjf-unsafe-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf_config_commands",
+        "libjf-config-commands"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "fabric-command-api-v2",
+        "libjf-base",
+        "fabricloader",
+        "libjf-config-core-v2"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "fabric-command-api-v2"
+          ],
+          "version": "3.1.2+fcdff87f02",
+          "deps": [
+            "minecraft",
+            "fabricloader",
+            "fabric-api-base"
+          ],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/libjf-config-commands-26.3.1.jar/META-INF/jars/fabric-command-api-v2-3.1.2+fcdff87f02.jar",
+          "id": "fabric-command-api-v2",
+          "services": [],
+          "environment": "UNKNOWN",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/libjf-config-commands-26.3.1.jar",
+      "id": "libjf-config-commands",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf_mainhttp_v0",
+        "libjf-mainhttp-v0"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/libjf-mainhttp-v0-26.3.1.jar",
+      "id": "libjf-mainhttp-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf-resource-pack-entry-widgets-v0",
+        "libjf_resource_pack_entry_widgets_v0"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "fabricloader"
+      ],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/libjf-resource-pack-entry-widgets-v0-26.3.1.jar",
+      "id": "libjf-resource-pack-entry-widgets-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    },
+    {
+      "isMod": true,
+      "IDs": [
+        "libjf-config-network-v0",
+        "libjf_config_network_v0"
+      ],
+      "version": "26.3.1",
+      "deps": [
+        "minecraft",
+        "fabric-networking-api-v1",
+        "fabric-command-api-v2",
+        "libjf-base",
+        "fabricloader",
+        "libjf-config-core-v2"
+      ],
+      "nestedMods": [
+        {
+          "isMod": true,
+          "IDs": [
+            "fabric-command-api-v2"
+          ],
+          "version": "3.1.2+fcdff87f02",
+          "deps": [
+            "minecraft",
+            "fabricloader",
+            "fabric-api-base"
+          ],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/libjf-config-network-v0-26.3.1.jar/META-INF/jars/fabric-command-api-v2-3.1.2+fcdff87f02.jar",
+          "id": "fabric-command-api-v2",
+          "services": [],
+          "environment": "UNKNOWN",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        },
+        {
+          "isMod": true,
+          "IDs": [
+            "fabric-networking-api-v1"
+          ],
+          "version": "6.3.8+fcdff87f02",
+          "deps": [
+            "fabricloader",
+            "fabric-api-base"
+          ],
+          "nestedMods": [],
+          "entryPath": "META-INF/jars/libjf-config-network-v0-26.3.1.jar/META-INF/jars/fabric-networking-api-v1-6.3.8+fcdff87f02.jar",
+          "id": "fabric-networking-api-v1",
+          "services": [],
+          "environment": "UNKNOWN",
+          "clientPresence": "OPTIONAL",
+          "environmentFromJarKnown": true
+        }
+      ],
+      "entryPath": "META-INF/jars/libjf-config-network-v0-26.3.1.jar",
+      "id": "libjf-config-network-v0",
+      "services": [],
+      "environment": "UNKNOWN",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "libjf",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

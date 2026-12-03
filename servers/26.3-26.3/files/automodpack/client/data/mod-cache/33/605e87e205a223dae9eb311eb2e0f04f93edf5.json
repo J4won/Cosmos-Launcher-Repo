@@ -1,0 +1,21 @@
+{
+  "isMod": true,
+  "IDs": [
+    "shouldersurfing"
+  ],
+  "hash": "33605e87e205a223dae9eb311eb2e0f04f93edf5",
+  "version": "5.3.0",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "forgeconfigapiport",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "shouldersurfing",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

@@ -1,0 +1,20 @@
+{
+  "isMod": true,
+  "IDs": [
+    "aitk"
+  ],
+  "hash": "3341b8f43aba9a21e701be8e150bc2d480acb53b",
+  "version": "1.2.2",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "aitk",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

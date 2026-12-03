@@ -1,0 +1,18 @@
+{
+  "isMod": true,
+  "IDs": [
+    "cameraoverhaul"
+  ],
+  "hash": "75bf51226af0323b851efe9dce441d606630288f",
+  "version": "2.1.2-fabric+mc.26.3-plus",
+  "deps": [
+    "minecraft",
+    "cloth-config2"
+  ],
+  "nestedMods": [],
+  "id": "cameraoverhaul",
+  "services": [],
+  "environment": "CLIENT",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

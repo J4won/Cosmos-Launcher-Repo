@@ -1,0 +1,35 @@
+{
+  "isMod": true,
+  "IDs": [
+    "vmp"
+  ],
+  "hash": "ef7581bcd175eda07e2ebff0ddfd3094aa36026b",
+  "version": "0.2.0+beta.7.238+26.3",
+  "deps": [
+    "minecraft",
+    "java",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "com_ibm_async_asyncutil"
+      ],
+      "version": "0.1.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/asyncutil-0.1.0.jar",
+      "id": "com_ibm_async_asyncutil",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "vmp",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

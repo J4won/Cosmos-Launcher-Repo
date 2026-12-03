@@ -1,0 +1,35 @@
+{
+  "isMod": true,
+  "IDs": [
+    "creativecore"
+  ],
+  "hash": "80a0fc2ac1269e037b044dc70b416a6e7a625647",
+  "version": "2.14.16",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "fabricloader"
+  ],
+  "nestedMods": [
+    {
+      "isMod": true,
+      "IDs": [
+        "net_neoforged_bus"
+      ],
+      "version": "7.2.0",
+      "deps": [],
+      "nestedMods": [],
+      "entryPath": "META-INF/jars/bus-7.2.0.jar",
+      "id": "net_neoforged_bus",
+      "services": [],
+      "environment": "UNIVERSAL",
+      "clientPresence": "OPTIONAL",
+      "environmentFromJarKnown": true
+    }
+  ],
+  "id": "creativecore",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}

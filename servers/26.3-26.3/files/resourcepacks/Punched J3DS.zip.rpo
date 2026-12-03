@@ -1,0 +1,11 @@
+{
+    buckets: true,
+    foods: true,
+    potions: true,
+    TotemOfUndying: true,
+    tools: true,
+    shears: true,
+    torchsAndLanterns: true,
+    torchsGlow: true,
+    lanternsGlow: true
+}

@@ -1,0 +1,21 @@
+{
+  "isMod": true,
+  "IDs": [
+    "letmedespawn"
+  ],
+  "hash": "3678d4413213897ab54e12e3e395b3801c861b05",
+  "version": "1.26.9.2",
+  "deps": [
+    "minecraft",
+    "fabric-api",
+    "java",
+    "almanac",
+    "fabricloader"
+  ],
+  "nestedMods": [],
+  "id": "letmedespawn",
+  "services": [],
+  "environment": "UNKNOWN",
+  "clientPresence": "OPTIONAL",
+  "environmentFromJarKnown": true
+}
